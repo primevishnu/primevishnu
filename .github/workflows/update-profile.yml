@@ -1,0 +1,67 @@
+name: Update Interactive Profile
+
+on:
+  schedule:
+    # Run once daily at 00:15 UTC to refresh the contribution snake & telemetry
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "scripts/update_stats.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate-snake:
+    name: Generate Contribution Snake SVGs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate snake animations from contribution graph
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publish snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  update-telemetry:
+    name: Sync Live GitHub Telemetry
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh telemetry SVG and README activity table
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_stats.py --username "${{ github.repository_owner }}"
+
+      - name: Commit updated telemetry if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/live-telemetry.svg README.md
+            git commit -m "chore: sync live GitHub telemetry [skip ci]"
+            git push
+          else
+            echo "Telemetry already up to date."
+          fi

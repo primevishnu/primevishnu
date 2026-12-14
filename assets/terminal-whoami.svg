@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-label="Interactive-style animated terminal profile session for primevishnu">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080d17"/>
+      <stop offset="100%" stop-color="#0e1627"/>
+    </linearGradient>
+
+    <linearGradient id="headerBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#162036"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <clipPath id="termFrame">
+      <rect x="0" y="0" width="1200" height="356" rx="14"/>
+    </clipPath>
+
+    <!-- Sequential Typing Reveal Clips -->
+    <clipPath id="t1"><rect x="34" y="60" width="0" height="24"><animate attributeName="width" from="0" to="720" dur="0.7s" begin="0.1s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t2"><rect x="34" y="88" width="0" height="22"><animate attributeName="width" from="0" to="720" dur="0.3s" begin="0.65s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t3"><rect x="34" y="112" width="0" height="22"><animate attributeName="width" from="0" to="720" dur="0.6s" begin="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t4"><rect x="34" y="136" width="0" height="22"><animate attributeName="width" from="0" to="720" dur="0.6s" begin="1.05s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t5"><rect x="34" y="160" width="0" height="22"><animate attributeName="width" from="0" to="720" dur="0.6s" begin="1.3s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t6"><rect x="34" y="184" width="0" height="22"><animate attributeName="width" from="0" to="720" dur="0.6s" begin="1.55s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t7"><rect x="34" y="208" width="0" height="22"><animate attributeName="width" from="0" to="720" dur="0.6s" begin="1.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t8"><rect x="34" y="232" width="0" height="22"><animate attributeName="width" from="0" to="720" dur="0.6s" begin="2.05s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t9"><rect x="34" y="256" width="0" height="22"><animate attributeName="width" from="0" to="720" dur="0.3s" begin="2.35s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t10"><rect x="34" y="290" width="0" height="26"><animate attributeName="width" from="0" to="720" dur="0.6s" begin="2.6s" fill="freeze"/></rect></clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.05s steps(1, end) infinite; }
+
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      .led-1 { animation: pulseDot 2.1s ease-in-out infinite; }
+      .led-2 { animation: pulseDot 2.1s ease-in-out 0.35s infinite; }
+      .led-3 { animation: pulseDot 2.1s ease-in-out 0.7s infinite; }
+      .led-4 { animation: pulseDot 2.1s ease-in-out 1.05s infinite; }
+      .led-5 { animation: pulseDot 2.1s ease-in-out 1.4s infinite; }
+      .led-6 { animation: pulseDot 2.1s ease-in-out 1.75s infinite; }
+
+      @keyframes barBreath1 {
+        0%, 100% { width: 112px; }
+        50% { width: 148px; }
+      }
+      @keyframes barBreath2 {
+        0%, 100% { width: 162px; }
+        50% { width: 138px; }
+      }
+      .cpu-bar { animation: barBreath1 4.2s ease-in-out infinite; }
+      .mem-bar { animation: barBreath2 5.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#termFrame)">
+    <rect width="1200" height="356" fill="url(#termBg)"/>
+
+    <!-- Window Title Bar -->
+    <rect width="1200" height="42" fill="url(#headerBar)"/>
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Window Controls -->
+    <circle cx="24" cy="21" r="6" fill="#fb7185"/>
+    <circle cx="44" cy="21" r="6" fill="#fbbf24"/>
+    <circle cx="64" cy="21" r="6" fill="#34d399"/>
+
+    <text x="410" y="25" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8">primevishnu@coe-bastion: ~/whoami — zsh</text>
+
+    <!-- Right Header Pill -->
+    <rect x="1010" y="10" width="166" height="22" rx="11" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.45"/>
+    <circle cx="1024" cy="21" r="3.5" fill="#34d399" class="led-1"/>
+    <text x="1035" y="25" class="mono" font-size="10.5" fill="#6ee7b7">SYSTEMS NOMINAL</text>
+
+    <!-- Left Pane: Terminal JSON Output -->
+    <g class="mono" font-size="13">
+      <g clip-path="url(#t1)">
+        <text x="34" y="76">
+          <tspan fill="#34d399">primevishnu</tspan><tspan fill="#64748b">@</tspan><tspan fill="#38bdf8">infra</tspan><tspan fill="#94a3b8">:~ $ </tspan><tspan fill="#f8fafc">cat ~/.profile.json</tspan>
+        </text>
+      </g>
+
+      <g clip-path="url(#t2)">
+        <text x="34" y="104" fill="#94a3b8">{</text>
+      </g>
+
+      <g clip-path="url(#t3)">
+        <text x="34" y="128">
+          <tspan fill="#7dd3fc">  "name"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"Vishnu Sai Samudrala"</tspan><tspan fill="#94a3b8">,</tspan>
+        </text>
+      </g>
+
+      <g clip-path="url(#t4)">
+        <text x="34" y="152">
+          <tspan fill="#7dd3fc">  "role"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"Associate Engineer · DevOps &amp; Database CoE"</tspan><tspan fill="#94a3b8">,</tspan>
+        </text>
+      </g>
+
+      <g clip-path="url(#t5)">
+        <text x="34" y="176">
+          <tspan fill="#7dd3fc">  "infra"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#86efac">"10 RHEL/Ubuntu nodes · 25+ services · Nginx + CF"</tspan><tspan fill="#94a3b8">,</tspan>
+        </text>
+      </g>
+
+      <g clip-path="url(#t6)">
+        <text x="34" y="200">
+          <tspan fill="#7dd3fc">  "cloud_iac"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#c4b5fd">"Azure"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c4b5fd">"AWS"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c4b5fd">"Terraform"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#c4b5fd">"Self-Hosted CI/CD"</tspan><tspan fill="#94a3b8">],</tspan>
+        </text>
+      </g>
+
+      <g clip-path="url(#t7)">
+        <text x="34" y="224">
+          <tspan fill="#7dd3fc">  "databases"</tspan><tspan fill="#94a3b8">: [</tspan><tspan fill="#fda4af">"Couchbase 8.0"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fda4af">"YugabyteDB"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fda4af">"Postgres"</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#fda4af">"Redis"</tspan><tspan fill="#94a3b8">],</tspan>
+        </text>
+      </g>
+
+      <g clip-path="url(#t8)">
+        <text x="34" y="248">
+          <tspan fill="#7dd3fc">  "ethos"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"Learn how it works under the hood before relying on it"</tspan>
+        </text>
+      </g>
+
+      <g clip-path="url(#t9)">
+        <text x="34" y="272" fill="#94a3b8">}</text>
+      </g>
+
+      <g clip-path="url(#t10)">
+        <text x="34" y="308">
+          <tspan fill="#34d399">primevishnu</tspan><tspan fill="#64748b">@</tspan><tspan fill="#38bdf8">infra</tspan><tspan fill="#94a3b8">:~ $ </tspan><tspan fill="#a5f3fc">watch -n1 systemctl status --active</tspan><tspan fill="#38bdf8" class="cursor"> █</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="774" y1="54" x2="774" y2="338" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Right Pane: Daemon Status Monitor -->
+    <g transform="translate(796, 56)">
+      <text x="0" y="14" class="mono" font-size="11.5" font-weight="700" fill="#64748b" letter-spacing="1.2">DAEMON TELEMETRY</text>
+      <text x="376" y="14" text-anchor="end" class="mono" font-size="11" fill="#38bdf8">systemctl · live</text>
+
+      <!-- 6 Daemon Rows -->
+      <g transform="translate(0, 28)" class="mono" font-size="11.5">
+        <rect x="0" y="0" width="376" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/>
+        <circle cx="15" cy="15" r="3.5" fill="#34d399" class="led-1"/>
+        <text x="28" y="19" fill="#e2e8f0">couchbase-8.cluster</text>
+        <text x="364" y="19" text-anchor="end" fill="#fb7185" font-size="10.5">MDS · SIZED</text>
+
+        <g transform="translate(0, 36)">
+          <rect x="0" y="0" width="376" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/>
+          <circle cx="15" cy="15" r="3.5" fill="#34d399" class="led-2"/>
+          <text x="28" y="19" fill="#e2e8f0">prometheus-grafana</text>
+          <text x="364" y="19" text-anchor="end" fill="#34d399" font-size="10.5">25 TARGETS</text>
+        </g>
+
+        <g transform="translate(0, 72)">
+          <rect x="0" y="0" width="376" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/>
+          <circle cx="15" cy="15" r="3.5" fill="#34d399" class="led-3"/>
+          <text x="28" y="19" fill="#e2e8f0">gh-runner.fleet</text>
+          <text x="364" y="19" text-anchor="end" fill="#38bdf8" font-size="10.5">SELF-HOSTED</text>
+        </g>
+
+        <g transform="translate(0, 108)">
+          <rect x="0" y="0" width="376" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/>
+          <circle cx="15" cy="15" r="3.5" fill="#34d399" class="led-4"/>
+          <text x="28" y="19" fill="#e2e8f0">nginx-cloudflare.edge</text>
+          <text x="364" y="19" text-anchor="end" fill="#fbbf24" font-size="10.5">NO PUBLIC IP</text>
+        </g>
+
+        <g transform="translate(0, 144)">
+          <rect x="0" y="0" width="376" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/>
+          <circle cx="15" cy="15" r="3.5" fill="#34d399" class="led-5"/>
+          <text x="28" y="19" fill="#e2e8f0">mirrorcall.libwebrtc</text>
+          <text x="364" y="19" text-anchor="end" fill="#a78bfa" font-size="10.5">DTLS-SRTP</text>
+        </g>
+
+        <g transform="translate(0, 180)">
+          <rect x="0" y="0" width="376" height="30" rx="6" fill="#0f172a" stroke="#1e293b"/>
+          <circle cx="15" cy="15" r="3.5" fill="#34d399" class="led-6"/>
+          <text x="28" y="19" fill="#e2e8f0">wayfarer.atlas</text>
+          <text x="364" y="19" text-anchor="end" fill="#6ee7b7" font-size="10.5">AES-256-GCM</text>
+        </g>
+      </g>
+
+      <!-- Live Resource Utilization Bars -->
+      <g transform="translate(0, 250)" class="mono" font-size="10.5">
+        <text x="0" y="11" fill="#94a3b8">CPU</text>
+        <rect x="34" y="3" width="290" height="8" rx="4" fill="#1e293b"/>
+        <rect x="34" y="3" width="120" height="8" rx="4" fill="#38bdf8" class="cpu-bar"/>
+        <text x="376" y="11" text-anchor="end" fill="#38bdf8">NOMINAL</text>
+
+        <text x="0" y="31" fill="#94a3b8">MEM</text>
+        <rect x="34" y="23" width="290" height="8" rx="4" fill="#1e293b"/>
+        <rect x="34" y="23" width="156" height="8" rx="4" fill="#818cf8" class="mem-bar"/>
+        <text x="376" y="31" text-anchor="end" fill="#a78bfa">TUNED</text>
+      </g>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1199" height="355" rx="14" fill="none" stroke="#1e293b" stroke-width="1"/>
+  </g>
+</svg>

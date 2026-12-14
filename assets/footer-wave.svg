@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="Animated footer signal wave for primevishnu">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+
+    <linearGradient id="footWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.20"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.20"/>
+    </linearGradient>
+
+    <linearGradient id="footWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <clipPath id="footFrame">
+      <rect x="0" y="0" width="1200" height="140" rx="14"/>
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cur { animation: blink 1s steps(1, end) infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footFrame)">
+    <rect width="1200" height="140" fill="url(#footBg)"/>
+
+    <!-- Dual Seamless Animated Waves -->
+    <path fill="url(#footWave1)" d="M0,78 C150,52 300,104 450,78 C600,52 750,104 900,78 C1050,52 1200,104 1350,78 C1500,52 1650,104 1800,78 C1950,52 2100,104 2250,78 L2400,78 L2400,140 L0,140 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path fill="url(#footWave2)" d="M0,94 C200,114 400,66 600,94 C800,114 1000,66 1200,94 C1400,114 1600,66 1800,94 C2000,114 2200,66 2400,94 L2400,140 L0,140 Z">
+      <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Engineering Motto -->
+    <text x="600" y="48" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#f8fafc">
+      "Understand how a tool works under the hood before relying on it."
+    </text>
+    <text x="600" y="74" text-anchor="middle" class="mono" font-size="12" fill="#38bdf8">
+      $ echo "Thanks for stopping by — let's build resilient systems."<tspan fill="#34d399" class="cur"> █</tspan>
+    </text>
+
+    <rect x="0.5" y="0.5" width="1199" height="139" rx="14" fill="none" stroke="#1e293b" stroke-width="1"/>
+  </g>
+</svg>
