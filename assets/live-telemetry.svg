@@ -61,11 +61,11 @@
       <g transform="translate(18, 158)" class="mono" font-size="11.5">
         <rect x="0" y="0" width="234" height="24" rx="5" fill="#090f1d"/>
         <text x="10" y="16" fill="#94a3b8">Public Repos</text>
-        <text x="224" y="16" text-anchor="end" font-weight="700" fill="#f8fafc">6 (4 Original)</text>
+        <text x="224" y="16" text-anchor="end" font-weight="700" fill="#f8fafc">4 Original</text>
 
         <rect x="0" y="30" width="234" height="24" rx="5" fill="#090f1d"/>
-        <text x="10" y="46" fill="#94a3b8">OSS PRs Authored</text>
-        <text x="224" y="46" text-anchor="end" font-weight="700" fill="#34d399">6 PRs</text>
+        <text x="10" y="46" fill="#94a3b8">Primary Stack</text>
+        <text x="224" y="46" text-anchor="end" font-weight="700" fill="#34d399">JavaScript</text>
 
         <rect x="0" y="60" width="234" height="24" rx="5" fill="#090f1d"/>
         <text x="10" y="76" fill="#94a3b8">Stars / Followers</text>
@@ -143,9 +143,9 @@
         <text x="12" y="59" class="mono" font-size="9.5" fill="#64748b">Hosted Services</text>
 
         <rect x="128" y="0" width="120" height="68" rx="8" fill="#090f1d" stroke="#065f46"/>
-        <text x="140" y="28" class="sans" font-size="22" font-weight="800" fill="#34d399">~90%</text>
-        <text x="140" y="46" class="mono" font-size="10" fill="#cbd5e1">Faster Sizing</text>
-        <text x="140" y="59" class="mono" font-size="9.5" fill="#64748b">Couchbase 8.0</text>
+        <text x="140" y="28" class="sans" font-size="22" font-weight="800" fill="#34d399">10</text>
+        <text x="140" y="46" class="mono" font-size="10" fill="#cbd5e1">Linux Nodes</text>
+        <text x="140" y="59" class="mono" font-size="9.5" fill="#64748b">RHEL / Ubuntu</text>
 
         <rect x="256" y="0" width="120" height="68" rx="8" fill="#090f1d" stroke="#312e81"/>
         <text x="268" y="28" class="sans" font-size="22" font-weight="800" fill="#a78bfa">~60%</text>

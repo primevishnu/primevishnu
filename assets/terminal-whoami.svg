@@ -73,7 +73,7 @@
     <circle cx="44" cy="21" r="6" fill="#fbbf24"/>
     <circle cx="64" cy="21" r="6" fill="#34d399"/>
 
-    <text x="410" y="25" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8">primevishnu@coe-bastion: ~/whoami — zsh</text>
+    <text x="410" y="25" text-anchor="middle" class="mono" font-size="12" fill="#94a3b8">primevishnu@prod-node: ~/whoami — zsh</text>
 
     <!-- Right Header Pill -->
     <rect x="1010" y="10" width="166" height="22" rx="11" fill="#064e3b" fill-opacity="0.45" stroke="#10b981" stroke-opacity="0.45"/>
@@ -94,13 +94,13 @@
 
       <g clip-path="url(#t3)">
         <text x="34" y="128">
-          <tspan fill="#7dd3fc">  "name"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"Vishnu Sai Samudrala"</tspan><tspan fill="#94a3b8">,</tspan>
+          <tspan fill="#7dd3fc">  "handle"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"primevishnu"</tspan><tspan fill="#94a3b8">,</tspan>
         </text>
       </g>
 
       <g clip-path="url(#t4)">
         <text x="34" y="152">
-          <tspan fill="#7dd3fc">  "role"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"Associate Engineer · DevOps &amp; Database CoE"</tspan><tspan fill="#94a3b8">,</tspan>
+          <tspan fill="#7dd3fc">  "role"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#fde68a">"DevOps &amp; Cloud Engineer · Database Infra"</tspan><tspan fill="#94a3b8">,</tspan>
         </text>
       </g>
 

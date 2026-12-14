@@ -8,7 +8,7 @@ Follow these steps to make this profile live at **https://github.com/primevishnu
 3. Leave it empty (do **not** initialize with a README or license).
 
 ## 2. Push With Your Personal Git Identity
-> Note: Your global git config currently points to a work identity (`s-vishnu007`). Set repo-local config here so commits belong to your personal GitHub account:
+> Note: Set repo-local config here so commits belong to your personal GitHub account:
 
 ```powershell
 git init -b main

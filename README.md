@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://github.com/primevishnu">
-    <img src="./assets/hero-banner.svg" width="100%" alt="Vishnu Sai Samudrala (@primevishnu) — DevOps & Cloud Engineer Animated Banner" />
+    <img src="./assets/hero-banner.svg" width="100%" alt="primevishnu — DevOps & Cloud Engineer Animated Banner" />
   </a>
 
   <br/>
@@ -21,9 +21,6 @@
   <p>
     <a href="https://www.linkedin.com/in/vishnu-sai-s-772332202" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:vishnusamudrala.work@gmail.com">
-      <img src="https://img.shields.io/badge/Email-vishnusamudrala.work%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://github.com/primevishnu?tab=repositories">
       <img src="https://img.shields.io/badge/Repositories-primevishnu-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
@@ -48,8 +45,8 @@
 
 <br/>
 
-- **Role:** DevOps & Cloud Engineer (`Associate Engineer`, Database Center of Excellence @ TechStar Group · Hyderabad, India)
-- **Scope:** End-to-end infrastructure across **10 RHEL/Ubuntu Linux nodes**, **Microsoft Azure**, and **AWS** — keeping **25+ services** continuously live, monitored, and cost-efficient.
+- **Handle:** `primevishnu` · Hyderabad, India
+- **Focus:** DevOps, Cloud &amp; Database Infrastructure across **10 RHEL/Ubuntu Linux nodes**, **Microsoft Azure**, and **AWS** — keeping **25+ services** continuously live, monitored, and cost-efficient.
 - **Mindset:** *"I like to understand how a tool works under the hood before I rely on it, which helps me troubleshoot faster and design setups that hold up."*
 - **What I Build Outside Work:** Privacy-first P2P Android apps ([MirrorCall](https://github.com/primevishnu/mirrorcall), [Wayfarer](https://github.com/primevishnu/wayfarer)) and offline-first web/desktop utilities ([Playlist Analyzer](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player)).
 
@@ -111,7 +108,7 @@
 
 <a id="featured-builds"></a>
 
-## 🚀 Featured Builds &amp; Open Source
+## 🚀 Featured Builds
 
 <div align="center">
   <img src="./assets/featured-builds.svg" width="100%" alt="Animated Showcase of Featured Builds by primevishnu" />
@@ -158,31 +155,6 @@
 
 </details>
 
-<details>
-<summary><b>🗄️ Couchbase Server 8.0 Cluster Sizing Engine (Database CoE)</b></summary>
-
-<br/>
-
-- **Scope:** Internal capacity planning engine built for Couchbase Server 8.0 workloads.
-- **What it does:** Translates workload metrics (data volume, traffic, active services) into Multi-Dimensional Scaling (MDS) node topologies, hardware specs, matching cloud instance estimates with monthly cost, and 1-year growth projections.
-- **Impact:** Cut cluster sizing from days of manual math to minutes (**~90% faster**) with explainable, internals-driven calculations.
-
-</details>
-
-<details>
-<summary><b>🤝 Open Source Contributions — pingdotgg/t3code</b></summary>
-
-<br/>
-
-Authored pull requests in [`pingdotgg/t3code`](https://github.com/pingdotgg/t3code) focusing on provider runtime diagnostics, pipe-draining safety, and auth probe reliability:
-- [`#38416`](https://github.com/pingdotgg/t3code/pull/38416) / [`#38185`](https://github.com/pingdotgg/t3code/pull/38185) — `fix(provider): show diagnostics for failed runtime verification`
-- [`#37936`](https://github.com/pingdotgg/t3code/pull/37936) — `fix(provider-core): bound status probe output while draining pipes`
-- [`#37896`](https://github.com/pingdotgg/t3code/pull/37896) — `fix(server): report managed runtime verification timeouts`
-- [`#37890`](https://github.com/pingdotgg/t3code/pull/37890) — `fix(kiro): validate whoami output before reporting authentication`
-- [`#37608`](https://github.com/pingdotgg/t3code/pull/37608) — `fix(cursor): keep completed sign-ins when access checks are unavailable`
-
-</details>
-
 ---
 
 <a id="tech-arsenal"></a>
@@ -201,7 +173,7 @@ Authored pull requests in [`pingdotgg/t3code`](https://github.com/pingdotgg/t3co
 - **Cloud &amp; Networking:** Microsoft Azure (VMs, VNets, VNet Peering, NSGs, Azure Firewall, Entra ID, RBAC, PIM), AWS (EC2, VPC, Security Groups, IAM), Terraform, OpenVPN, Nginx, Cloudflare DNS &amp; routing, TCP/IP.
 - **CI/CD &amp; Containers:** GitHub Actions, Self-Hosted Runners, Docker, SonarQube, Spring Boot &amp; React artifact packaging, `systemd`.
 - **Observability &amp; OS:** Prometheus, Grafana, PromQL, Node Exporter, Spring Boot Actuator, Micrometer, RHEL, Ubuntu, Bash, Python.
-- **Databases &amp; Data Platforms:** Couchbase Server 8.0 &amp; Capella (multi-node setup, MDS sizing, administration), YugabyteDB, PostgreSQL, MySQL, Oracle, Redis, Aerospike, Cassandra / Debezium / Kafka CDC pipelines.
+- **Databases &amp; Data Platforms:** Couchbase Server 8.0 &amp; Capella (multi-node setup, administration), YugabyteDB, PostgreSQL, MySQL, Oracle, Redis, Aerospike, Cassandra / Debezium / Kafka CDC pipelines.
 - **Application Development:** Python, Java, JavaScript, C++ (`libwebrtc` / Android `Camera2`), HTML/CSS, SQLite, IndexedDB.
 
 </details>
@@ -234,12 +206,11 @@ Authored pull requests in [`pingdotgg/t3code`](https://github.com/pingdotgg/t3co
 | Repository | Primary Stack | Summary | Stars | Updated |
 | :--- | :--- | :--- | :---: | :---: |
 | [**Local-Playlist-Length-Calculator-player**](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player) | `JavaScript` | calculates playlist lengths, plays videos and tracks progress. | 0 | `2026-12-14` |
-| [**t3code**](https://github.com/primevishnu/t3code) | `Multi / Docs (Fork)` | The best way to control Claude Code, Codex and more from any computer or phone | 0 | `2026-11-19` |
 | [**mirrorcall**](https://github.com/primevishnu/mirrorcall) | `JavaScript` | Private, two-person Android video calls with on-the-fly camera flip/mirroring for the ones who are chopped when viewed mirrored. | 0 | `2026-11-16` |
 | [**wayfarer**](https://github.com/primevishnu/wayfarer) | `Java` | A private atlas for two - encrypted, peer-to-peer location sharing Android app and private server. | 0 | `2026-11-16` |
 | [**ARRAYSORT**](https://github.com/primevishnu/ARRAYSORT) | `HTML` | Experimental utility repository. | 0 | `2021-06-03` |
 
-<sub>Last live telemetry sync: <code>2026-12-14 04:55 UTC</code> · Auto-updated by GitHub Actions</sub>
+<sub>Last live telemetry sync: <code>2026-12-14 04:59 UTC</code> · Auto-updated by GitHub Actions</sub>
 <!-- LIVE_ACTIVITY:END -->
 
 ---

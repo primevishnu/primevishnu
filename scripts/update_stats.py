@@ -60,10 +60,6 @@ def fetch_profile_data(username: str, token: str | None) -> dict:
         f"https://api.github.com/users/{username}/repos?per_page=100&sort=updated",
         token,
     )
-    pr_search = gh_get(
-        f"https://api.github.com/search/issues?q=author:{username}+type:pr&per_page=5",
-        token,
-    )
 
     original_repos = [
         r for r in repos if not r.get("fork") and r.get("name") != username
@@ -90,8 +86,7 @@ def fetch_profile_data(username: str, token: str | None) -> dict:
     created_dt = datetime.fromisoformat(created_str.replace("Z", "+00:00"))
     years = max(1, int((datetime.now(timezone.utc) - created_dt).days // 365))
 
-    total_stars = sum(int(r.get("stargazers_count", 0)) for r in repos)
-    oss_prs = int(pr_search.get("total_count", 0))
+    total_stars = sum(int(r.get("stargazers_count", 0)) for r in original_repos)
 
     return {
         "username": username,
@@ -100,9 +95,9 @@ def fetch_profile_data(username: str, token: str | None) -> dict:
         "followers": int(user.get("followers", 0)),
         "total_stars": total_stars,
         "years": years,
-        "oss_prs": oss_prs,
+        "top_language": languages[0]["name"] if languages else "Python",
         "languages": languages,
-        "repos": repos,
+        "repos": original_repos,
         "synced_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
     }
 
@@ -129,9 +124,9 @@ def render_telemetry_svg(data: dict) -> str:
 
     languages_svg = "\n".join(lang_blocks)
     username = html.escape(data["username"])
-    repos_label = f"{data['public_repos']} ({data['original_repos']} Original)"
+    repos_label = f"{data['original_repos']} Original"
     stars_followers = f"{data['total_stars']} stars · {data['followers']}"
-    oss_label = f"{data['oss_prs']} PRs" if data["oss_prs"] else "Active"
+    top_lang_label = data["top_language"]
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Grafana-inspired Live GitHub Telemetry Dashboard for {username}">
   <defs>
@@ -199,8 +194,8 @@ def render_telemetry_svg(data: dict) -> str:
         <text x="224" y="16" text-anchor="end" font-weight="700" fill="#f8fafc">{html.escape(repos_label)}</text>
 
         <rect x="0" y="30" width="234" height="24" rx="5" fill="#090f1d"/>
-        <text x="10" y="46" fill="#94a3b8">OSS PRs Authored</text>
-        <text x="224" y="46" text-anchor="end" font-weight="700" fill="#34d399">{html.escape(oss_label)}</text>
+        <text x="10" y="46" fill="#94a3b8">Primary Stack</text>
+        <text x="224" y="46" text-anchor="end" font-weight="700" fill="#34d399">{html.escape(top_lang_label)}</text>
 
         <rect x="0" y="60" width="234" height="24" rx="5" fill="#090f1d"/>
         <text x="10" y="76" fill="#94a3b8">Stars / Followers</text>
@@ -231,9 +226,9 @@ def render_telemetry_svg(data: dict) -> str:
         <text x="12" y="59" class="mono" font-size="9.5" fill="#64748b">Hosted Services</text>
 
         <rect x="128" y="0" width="120" height="68" rx="8" fill="#090f1d" stroke="#065f46"/>
-        <text x="140" y="28" class="sans" font-size="22" font-weight="800" fill="#34d399">~90%</text>
-        <text x="140" y="46" class="mono" font-size="10" fill="#cbd5e1">Faster Sizing</text>
-        <text x="140" y="59" class="mono" font-size="9.5" fill="#64748b">Couchbase 8.0</text>
+        <text x="140" y="28" class="sans" font-size="22" font-weight="800" fill="#34d399">10</text>
+        <text x="140" y="46" class="mono" font-size="10" fill="#cbd5e1">Linux Nodes</text>
+        <text x="140" y="59" class="mono" font-size="9.5" fill="#64748b">RHEL / Ubuntu</text>
 
         <rect x="256" y="0" width="120" height="68" rx="8" fill="#090f1d" stroke="#312e81"/>
         <text x="268" y="28" class="sans" font-size="22" font-weight="800" fill="#a78bfa">~60%</text>
