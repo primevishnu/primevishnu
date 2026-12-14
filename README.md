@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#terminal-whoami"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/hero-banner.svg" /><img src="./assets/hero-banner.svg" width="100%" alt="primevishnu · DevOps &amp; Cloud Engineer · 25+ services across 10 Linux nodes, self-hosted CI and Android apps" /></picture></a>
+  <a href="#terminal-whoami"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/hero-banner.svg" /><img src="./assets/hero-banner.svg" width="100%" alt="primevishnu · DevOps &amp; Cloud Engineer · Cloud infrastructure, CI/CD, databases and Android apps" /></picture></a>
 </p>
 
 <p align="center">
@@ -14,14 +14,14 @@
 
 <a id="terminal-whoami"></a>
 
-I run Linux services, build deployment pipelines and look after databases. My side projects usually start with a question like *can a compass point to a friend?*
+I work with Linux infrastructure, build deployment pipelines and manage databases. My side projects usually start with a question like *can a compass point to a friend?*
 
 <p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/terminal-whoami.svg" /><img src="./assets/terminal-whoami.svg" width="100%" alt="Terminal showing my cloud, Linux, database and app tools alongside a map of the services in my delivery pipeline" /></picture></p>
 
 <details>
 <summary><b>Inside my setup</b> · Cloud, databases and automation</summary>
 
-I work across Azure and AWS, with 10 RHEL and Ubuntu nodes running more than 25 services. I use Terraform for infrastructure, Bash and Python for routine maintenance, and self-hosted runners for builds.
+I have hands-on experience across Azure and AWS infrastructure, RHEL and Ubuntu Linux administration, Terraform for provisioning, Bash and Python for automation, and self-hosted CI/CD runners.
 
 I like to understand how a tool works before I depend on it. For a slow API, that means following a request from Nginx to the application, checking JVM metrics and comparing those with what the database is doing.
 
@@ -97,7 +97,7 @@ While two people share their locations, a compass needle points toward the other
 3. **Deploy** · Cloudflare handles DNS, Nginx routes requests and `systemd` restarts failed services.
 4. **Observe** · Node Exporter collects host metrics. Spring Boot Actuator and Micrometer expose application metrics. Prometheus collects them and Grafana shows both views together.
 
-**What changed** · On this setup, self-hosting cut build queues by about half and reduced deployment time by roughly 60%. The monitoring changes cut recovery time by about half.
+**Focus** · Combining self-hosted runners, containerized packaging, automated service restarts and unified host-to-database observability.
 
 </details>
 

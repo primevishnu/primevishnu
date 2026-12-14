@@ -124,23 +124,23 @@
   </g>
   <g transform="translate(52 293)">
     <g transform="translate(0 0)">
-      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">25+</text>
-      <text x="0" y="46" font-size="18" fill="#a8b2c8">services</text>
+      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">Cloud</text>
+      <text x="0" y="46" font-size="18" fill="#a8b2c8">Azure · AWS</text>
     </g>
     <g transform="translate(163 0)">
       <path d="M-24 0V48" stroke="#363b57" stroke-width="1.5" />
-      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">10</text>
-      <text x="0" y="46" font-size="18" fill="#a8b2c8">Linux nodes</text>
+      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">CI/CD</text>
+      <text x="0" y="46" font-size="18" fill="#a8b2c8">Linux · Docker</text>
     </g>
     <g transform="translate(346 0)">
       <path d="M-24 0V48" stroke="#363b57" stroke-width="1.5" />
-      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">$0</text>
-      <text x="0" y="46" font-size="18" fill="#a8b2c8">CI tooling</text>
+      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">Data</text>
+      <text x="0" y="46" font-size="18" fill="#a8b2c8">SQL · NoSQL</text>
     </g>
     <g transform="translate(512 0)">
       <path d="M-24 0V48" stroke="#363b57" stroke-width="1.5" />
-      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">P2P</text>
-      <text x="0" y="46" font-size="18" fill="#a8b2c8">Android apps</text>
+      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">Apps</text>
+      <text x="0" y="46" font-size="18" fill="#a8b2c8">P2P · Offline</text>
     </g>
   </g>
 </g></defs>
