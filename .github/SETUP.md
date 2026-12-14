@@ -1,15 +1,27 @@
-# The Midnight Workshop
+# Publishing Your Interactive GitHub Profile (`primevishnu/primevishnu`)
 
-The profile lives in the root README. Its images use local SVG paths, embedded CSS animation and a reduced-motion mode. The three project illustrations open their repositories. The drawer puzzle uses nested GitHub disclosures and works without an account.
+Follow these steps to make this profile live at **https://github.com/primevishnu**:
 
-## Drawing the notebook
+## 1. Create the Special Profile Repository on GitHub
+1. Sign in to GitHub as **`primevishnu`**.
+2. Create a new **Public** repository named **`primevishnu`** (the exact match with your username makes GitHub display `README.md` at the top of your profile page).
+3. Leave it empty (do **not** initialize with a README or license).
 
-With Python 3.12 or newer, run `python -B scripts/workshop.py` to redraw the eight illustrations. Run `python -B scripts/test_workshop.py` to exercise the actual destination links, image files and bot logic offline.
+## 2. Push With Your Personal Git Identity
+> Note: Set repo-local config here so commits belong to your personal GitHub account:
 
-The two PNG downloads are static snapshots. After changing the wallpaper art, render the desktop and pocket SVGs in a browser with reduced motion enabled at 3840 × 2160 and 1200 × 2600 respectively. Keep the SVG aspect ratio.
+```powershell
+git init -b main
+git config user.name "primevishnu"
+git config user.email "<your-personal-github-email>"
+git add .
+git commit -m "feat: add interactive animated GitHub profile"
+git remote add origin https://github.com/primevishnu/primevishnu.git
+git push -u origin main
+```
 
-## Sending the moth
-
-The three links prepare public issues. Only open issues matching the exact title and request text in `scripts/flight.py` qualify. GitHub Actions reads pending requests in order and updates the scene, caption and flight count. The sky fills with up to 75 extra stars. Only the stop, total and latest issue number are stored in the repository.
-
-The bot closes matching requests after a successful push. If a run fails, rerun **Midnight Workshop** on main. A daily run also checks for undelivered requests and redraws the contribution snake in the output branch. Keep issues and Actions enabled. The delivery job requests repository contents and issue write permissions, and needs to be able to push to main.
+## 3. Activate the Contribution Snake & Daily Live Telemetry
+1. On GitHub, open **`https://github.com/primevishnu/primevishnu/settings/actions`**.
+2. Under **Workflow permissions**, select **Read and write permissions** and save.
+3. Open the **Actions** tab → select **Update Interactive Profile** → click **Run workflow**.
+4. In ~25 seconds, the workflow creates the `output` branch containing your animated dark & light Contribution Snake SVGs and refreshes `assets/live-telemetry.svg` + the Live Repository Radar table. From then on, it runs automatically every day!
