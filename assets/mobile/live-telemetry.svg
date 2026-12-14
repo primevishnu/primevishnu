@@ -17,7 +17,7 @@
   <text x="735" y="83" class="value">16</text>
   <text x="30" y="188">JavaScript</text>
   <rect x="193" y="177" width="163" height="9" rx="4" fill="#2d3249" />
-  <rect class="grow" x="193" y="177" width="78.04" height="9" rx="4" fill="#b3a3ff" />
+  <rect class="grow" x="193" y="177" width="78.06" height="9" rx="4" fill="#b3a3ff" />
   <text x="435" y="188" text-anchor="end" fill="#b3a3ff">47.9%</text>
   <text x="30" y="219">Java</text>
   <rect x="193" y="208" width="163" height="9" rx="4" fill="#2d3249" />
@@ -25,11 +25,11 @@
   <text x="435" y="219" text-anchor="end" fill="#66e3c4">16.0%</text>
   <text x="30" y="250">CSS</text>
   <rect x="193" y="239" width="163" height="9" rx="4" fill="#2d3249" />
-  <rect class="grow" x="193" y="239" width="20.73" height="9" rx="4" fill="#83bfff" />
+  <rect class="grow" x="193" y="239" width="20.72" height="9" rx="4" fill="#83bfff" />
   <text x="435" y="250" text-anchor="end" fill="#83bfff">12.7%</text>
   <text x="30" y="281">Python</text>
   <rect x="193" y="270" width="163" height="9" rx="4" fill="#2d3249" />
-  <rect class="grow" x="193" y="270" width="16.97" height="9" rx="4" fill="#dbb0fa" />
+  <rect class="grow" x="193" y="270" width="16.96" height="9" rx="4" fill="#dbb0fa" />
   <text x="435" y="281" text-anchor="end" fill="#dbb0fa">10.4%</text>
   <text x="30" y="312">HTML</text>
   <rect x="193" y="301" width="163" height="9" rx="4" fill="#2d3249" />
