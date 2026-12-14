@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="354" viewBox="0 0 360 354" role="img" aria-label="Wayfarer" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Wayfarer</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#10121b"/>
+      <stop offset="1" stop-color="#151828"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ac96ff"/>
+      <stop offset=".56" stop-color="#88b5ff"/>
+      <stop offset="1" stop-color="#61e9c5"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#9ba4df" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}} .pulse{animation:pulse 3s ease-in-out infinite}
+    @keyframes seek{0%,100%{transform:rotate(25deg)}44%{transform:rotate(-38deg)}66%{transform:rotate(40deg)}} .seek{transform:rotate(25deg);animation:seek 8s ease-in-out infinite}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect x="0.75" y="0.75" width="358.5" height="352.5" rx="17" fill="url(#base)" stroke="#30354a"/>
+  <rect x="1" y="1" width="358" height="178" rx="16" fill="url(#grid)" stroke="none"/>
+  <g transform="translate(180 96)">
+    <path d="M-171 -54q50 28 90 1t95 8t86-6t70 0" stroke="#365253" stroke-width="1.2"/>
+    <path d="M-171 -36q50 28 90 1t95 8t86-6t70 0" stroke="#365253" stroke-width="1.2"/>
+    <path d="M-171 -18q50 28 90 1t95 8t86-6t70 0" stroke="#365253" stroke-width="1.2"/>
+    <path d="M-171 0q50 28 90 1t95 8t86-6t70 0" stroke="#365253" stroke-width="1.2"/>
+    <path d="M-171 18q50 28 90 1t95 8t86-6t70 0" stroke="#365253" stroke-width="1.2"/>
+    <path d="M-171 36q50 28 90 1t95 8t86-6t70 0" stroke="#365253" stroke-width="1.2"/>
+    <path d="M-171 54q50 28 90 1t95 8t86-6t70 0" stroke="#365253" stroke-width="1.2"/>
+    <circle cx="0" cy="-5" r="65" fill="#10121c" stroke="#315653"/>
+    <circle cx="0" cy="-5" r="56" fill="none" stroke="#66e3c4" stroke-width="5" stroke-dasharray="1 10"/>
+    <g transform="translate(0 -5)">
+      <circle cx="0" cy="0" r="44" fill="#142b31" stroke="#30605b"/>
+      <g class="seek">
+        <path d="M0-41L13 0L0-6L-13 0Z" stroke="#66e3c4" stroke-width="2" fill="#66e3c4"/>
+        <path d="M0 41L13 0L0 6L-13 0Z" stroke="#b3a3ff" stroke-width="2" fill="#b3a3ff"/>
+      </g>
+    </g>
+    <g transform="translate(-114 23)">
+      <circle cx="0" cy="0" r="15" fill="none" stroke="#66e3c4" class="pulse"/>
+      <circle cx="0" cy="0" r="5" fill="#66e3c4" stroke="none"/>
+    </g>
+    <g transform="translate(119 -31)">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#66e3c4" class="pulse"/>
+      <circle cx="0" cy="0" r="5" fill="#66e3c4" stroke="none"/>
+    </g>
+  </g>
+  <path d="M1 180H359" stroke="#30364a" stroke-width="1.5"/>
+  <text x="23" y="221" font-size="28" fill="#f1f3ff" font-weight="650">Wayfarer</text>
+  <path d="M317 223L334 206M319 206H334V221" stroke="#66e3c4" stroke-width="2.4"/>
+  <text x="23" y="257" font-size="20" fill="#c1cadb">A private compass that</text>
+  <text x="23" y="284" font-size="20" fill="#c1cadb">points to a friend.</text>
+  <text x="23" y="329" font-size="17" fill="#66e3c4" class="mono">Java  /  Cloudflare</text>
+</svg>

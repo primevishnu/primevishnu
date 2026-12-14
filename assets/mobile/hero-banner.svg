@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="745" viewBox="0 0 710 745" role="img" aria-label="primevishnu · DevOps and cloud engineering" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>primevishnu · DevOps and cloud engineering</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#10121b" />
+      <stop offset="1" stop-color="#151828" />
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ac96ff" />
+      <stop offset=".56" stop-color="#88b5ff" />
+      <stop offset="1" stop-color="#61e9c5" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#9ba4df" stroke-opacity=".08" />
+    </pattern>
+    <radialGradient id="halo">
+      <stop stop-color="#6b57ec" stop-opacity=".48" />
+      <stop offset="1" stop-color="#6b57ec" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="lid" x2="1" y2=".6">
+      <stop stop-color="#7062dc" />
+      <stop offset="1" stop-color="#383675" />
+    </linearGradient>
+  <g id="original"><rect x="0.75" y="0.75" width="1198.5" height="406.5" rx="0" fill="url(#base)" stroke="none" />
+  <rect x="1" y="1" width="1198" height="406" rx="17" fill="url(#grid)" stroke="none" />
+  <g transform="translate(0 375)">
+    <g class="waves">
+      <path d="M0 0q125 -40 250 0t250 0t250 0t250 0t250 0t250 0t250 0t250 0" stroke="url(#accent)" stroke-width="1.3" opacity="0.55" />
+      <path d="M0 4q125 -34 250 0t250 0t250 0t250 0t250 0t250 0t250 0t250 0" stroke="url(#accent)" stroke-width="1.3" opacity="0.50" />
+      <path d="M0 8q125 -28 250 0t250 0t250 0t250 0t250 0t250 0t250 0t250 0" stroke="url(#accent)" stroke-width="1.3" opacity="0.45" />
+      <path d="M0 12q125 -22 250 0t250 0t250 0t250 0t250 0t250 0t250 0t250 0" stroke="url(#accent)" stroke-width="1.3" opacity="0.40" />
+      <path d="M0 16q125 -16 250 0t250 0t250 0t250 0t250 0t250 0t250 0t250 0" stroke="url(#accent)" stroke-width="1.3" opacity="0.35" />
+      <path d="M0 20q125 -10 250 0t250 0t250 0t250 0t250 0t250 0t250 0t250 0" stroke="url(#accent)" stroke-width="1.3" opacity="0.30" />
+      <path d="M0 24q125 -4 250 0t250 0t250 0t250 0t250 0t250 0t250 0t250 0" stroke="url(#accent)" stroke-width="1.3" opacity="0.25" />
+      <path d="M0 28q125 2 250 0t250 0t250 0t250 0t250 0t250 0t250 0t250 0" stroke="url(#accent)" stroke-width="1.3" opacity="0.20" />
+    </g>
+  </g>
+  <g transform="translate(930 189)">
+    <circle cx="0" cy="0" r="194" fill="url(#halo)" stroke="none" />
+    <g class="orbit">
+      <circle cx="0" cy="0" r="98" fill="none" stroke="#b3a3ff" stroke-opacity=".43" stroke-dasharray="3 7" />
+      <circle cx="0" cy="0" r="128" fill="none" stroke="#66e3c4" stroke-opacity=".43" stroke-dasharray="1 9" />
+      <circle cx="0" cy="0" r="157" fill="none" stroke="#b3a3ff" stroke-opacity=".43" stroke-dasharray="13 6" />
+      <circle cx="0" cy="-128" r="4" fill="#66e3c4" stroke="none" />
+      <circle cx="157" cy="0" r="4" fill="#b3a3ff" stroke="none" />
+      <circle cx="0" cy="98" r="4" fill="#83bfff" stroke="none" />
+    </g>
+    <path d="M0 0L-165 -68" stroke="#373b67" stroke-width="2" />
+    <path d="M0 0L-165 -68" stroke="#66e3c4" stroke-width="3.4" class="flow" stroke-dasharray="5 175" />
+    <g transform="translate(-165 -68)">
+      <circle cx="0" cy="0" r="26" fill="#10121c" stroke="#525680" />
+      <path d="M-13 9a8 8 0 0 1-1-16 12 12 0 0 1 23-1A9 9 0 1 1 12 9Z" stroke="#66e3c4" stroke-width="2.5" />
+      <text x="0" y="47" font-size="17" fill="#d6d9ef" text-anchor="middle">Azure · AWS</text>
+    </g>
+    <path d="M0 0L150 -98" stroke="#373b67" stroke-width="2" />
+    <path d="M0 0L150 -98" stroke="#66e3c4" stroke-width="3.4" class="flow" stroke-dasharray="5 175" />
+    <g transform="translate(150 -98)">
+      <circle cx="0" cy="0" r="26" fill="#10121c" stroke="#525680" />
+      <path d="M-10-10v20m0-5Q10 5 10-9 M-10-10a4 4 0 1 0-.01 0M10-9a4 4 0 1 0-.01 0M-10 18a4 4 0 1 0-.01 0" stroke="#b3a3ff" stroke-width="2.5" />
+      <text x="0" y="47" font-size="17" fill="#d6d9ef" text-anchor="middle">CI/CD</text>
+    </g>
+    <path d="M0 0L171 54" stroke="#373b67" stroke-width="2" />
+    <path d="M0 0L171 54" stroke="#66e3c4" stroke-width="3.4" class="flow" stroke-dasharray="5 175" />
+    <g transform="translate(171 54)">
+      <circle cx="0" cy="0" r="26" fill="#10121c" stroke="#525680" />
+      <path d="M-15-10a15 6 0 1 0 30 0 15 6 0 1 0-30 0V10a15 6 0 0 0 30 0V-10M-15 0a15 6 0 0 0 30 0" stroke="#66e3c4" stroke-width="2.5" />
+      <text x="0" y="47" font-size="17" fill="#d6d9ef" text-anchor="middle">Databases</text>
+    </g>
+    <path d="M0 0L-148 94" stroke="#373b67" stroke-width="2" />
+    <path d="M0 0L-148 94" stroke="#66e3c4" stroke-width="3.4" class="flow" stroke-dasharray="5 175" />
+    <g transform="translate(-148 94)">
+      <circle cx="0" cy="0" r="26" fill="#10121c" stroke="#525680" />
+      <path d="M-19 1H-10L-5-11L3 14L9-3L12 1H19" stroke="#b3a3ff" stroke-width="2.5" />
+      <text x="0" y="47" font-size="17" fill="#d6d9ef" text-anchor="middle">Monitoring</text>
+    </g>
+    <path d="M0 0L16 -141" stroke="#373b67" stroke-width="2" />
+    <path d="M0 0L16 -141" stroke="#66e3c4" stroke-width="3.4" class="flow" stroke-dasharray="5 175" />
+    <g transform="translate(16 -141)">
+      <circle cx="0" cy="0" r="26" fill="#10121c" stroke="#525680" />
+      <path d="M-9-10L-19 0L-9 10M9-10L19 0L9 10M4-15L-4 15" stroke="#b3a3ff" stroke-width="2.5" />
+      <text x="0" y="47" font-size="17" fill="#d6d9ef" text-anchor="middle">WebRTC</text>
+    </g>
+    <g class="float">
+      <g transform="translate(0 38)">
+        <path d="M-69-4L0-37L69-4V12L0 46L-69 12Z" stroke="#998dfd" stroke-width="1.6" fill="#302965" />
+        <path d="M0 30V46L69 12V-4Z" stroke="#8473f4" stroke-width="1.4" fill="#201b47" />
+        <path d="M-69-4L0-37L69-4L0 30Z" stroke="#c5c0ff" stroke-width="1.6" fill="url(#lid)" />
+        <path d="M-54 10L-30 22" stroke="#e5dcff" stroke-width="2.4" />
+        <circle cx="53" cy="12" r="2.8" fill="#66e3c4" stroke="none" />
+        <circle cx="43" cy="17" r="2.8" fill="#66e3c4" stroke="none" />
+      </g>
+      <g transform="translate(0 9)">
+        <path d="M-69-4L0-37L69-4V12L0 46L-69 12Z" stroke="#998dfd" stroke-width="1.6" fill="#302965" />
+        <path d="M0 30V46L69 12V-4Z" stroke="#8473f4" stroke-width="1.4" fill="#201b47" />
+        <path d="M-69-4L0-37L69-4L0 30Z" stroke="#c5c0ff" stroke-width="1.6" fill="url(#lid)" />
+        <path d="M-54 10L-30 22" stroke="#e5dcff" stroke-width="2.4" />
+        <circle cx="53" cy="12" r="2.8" fill="#66e3c4" stroke="none" />
+        <circle cx="43" cy="17" r="2.8" fill="#66e3c4" stroke="none" />
+      </g>
+      <g transform="translate(0 -20)">
+        <path d="M-69-4L0-37L69-4V12L0 46L-69 12Z" stroke="#998dfd" stroke-width="1.6" fill="#302965" />
+        <path d="M0 30V46L69 12V-4Z" stroke="#8473f4" stroke-width="1.4" fill="#201b47" />
+        <path d="M-69-4L0-37L69-4L0 30Z" stroke="#c5c0ff" stroke-width="1.6" fill="url(#lid)" />
+        <path d="M-54 10L-30 22" stroke="#e5dcff" stroke-width="2.4" />
+        <circle cx="53" cy="12" r="2.8" fill="#66e3c4" stroke="none" />
+        <circle cx="43" cy="17" r="2.8" fill="#66e3c4" stroke="none" />
+      </g>
+      <g transform="translate(0 -26)">
+        <g transform="scale(1.1 .75)">
+          <path d="M-9-10L-19 0L-9 10M9-10L19 0L9 10M4-15L-4 15" stroke="#f1f3ff" stroke-width="2.5" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <text x="52" y="66" font-size="23" fill="#a8b2c8" class="mono"><tspan fill="#66e3c4">~</tspan> $ whoami</text>
+  <text x="48" y="154" font-size="86" fill="url(#accent)" letter-spacing="-3" font-weight="720">primevishnu</text>
+  <text x="52" y="208" font-size="32" fill="#f1f3ff" font-weight="650">DevOps &amp; Cloud Engineer</text>
+  <g transform="translate(54 251)">
+    <rect x="0" y="-16" width="4" height="20" rx="2" fill="#66e3c4" stroke="none" class="pulse" />
+    <text x="16" y="0" font-size="22" fill="#c8cce4" class="mono role r0">Azure · AWS · Terraform</text>
+    <text x="16" y="0" font-size="22" fill="#c8cce4" class="mono role r1">Self-hosted CI/CD · Linux</text>
+    <text x="16" y="0" font-size="22" fill="#c8cce4" class="mono role r2">Database infrastructure</text>
+    <text x="16" y="0" font-size="22" fill="#c8cce4" class="mono role r3">WebRTC · Local-first apps</text>
+  </g>
+  <g transform="translate(52 293)">
+    <g transform="translate(0 0)">
+      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">25+</text>
+      <text x="0" y="46" font-size="18" fill="#a8b2c8">services</text>
+    </g>
+    <g transform="translate(163 0)">
+      <path d="M-24 0V48" stroke="#363b57" stroke-width="1.5" />
+      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">10</text>
+      <text x="0" y="46" font-size="18" fill="#a8b2c8">Linux nodes</text>
+    </g>
+    <g transform="translate(346 0)">
+      <path d="M-24 0V48" stroke="#363b57" stroke-width="1.5" />
+      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">$0</text>
+      <text x="0" y="46" font-size="18" fill="#a8b2c8">CI tooling</text>
+    </g>
+    <g transform="translate(512 0)">
+      <path d="M-24 0V48" stroke="#363b57" stroke-width="1.5" />
+      <text x="0" y="19" font-size="26" fill="#f1f3ff" font-weight="650">P2P</text>
+      <text x="0" y="46" font-size="18" fill="#a8b2c8">Android apps</text>
+    </g>
+  </g>
+</g></defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes flow{to{stroke-dashoffset:-180}} .flow{animation:flow 5s linear infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}} .pulse{animation:pulse 3s ease-in-out infinite}
+    @keyframes glide{to{transform:translateX(-500px)}} .waves{animation:glide 18s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .orbit{animation:spin 48s linear infinite}
+    @keyframes float{50%{transform:translateY(-6px)}}
+    .float{animation:float 6s ease-in-out infinite}
+    @keyframes swap{0%,20%{opacity:1}23%,98%{opacity:0}100%{opacity:1}}
+    .role{opacity:0;animation:swap 16s linear infinite}
+    .r0{opacity:1}.r1{animation-delay:-12s}.r2{animation-delay:-8s}.r3{animation-delay:-4s}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="710" height="745" rx="14" fill="#141724" /><svg x="0" y="0" width="710" height="278" viewBox="0 0 710 278" overflow="hidden"><use href="#original" /></svg><svg x="125" y="278" width="460" height="337" viewBox="700 12 460 337" overflow="hidden"><use href="#original" /></svg><svg x="0" y="615" width="710" height="130" viewBox="0 278 710 130" overflow="hidden"><use href="#original" /></svg><rect x="1" y="1" width="708" height="743" rx="14" fill="none" stroke="#30354a" /></svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="388" viewBox="0 0 540 388" role="img" aria-label="Six stages from a Git pull request to monitoring and feedback" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Six stages from a Git pull request to monitoring and feedback</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#10121b" />
+      <stop offset="1" stop-color="#151828" />
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ac96ff" />
+      <stop offset=".56" stop-color="#88b5ff" />
+      <stop offset="1" stop-color="#61e9c5" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#9ba4df" stroke-opacity=".08" />
+    </pattern>
+  <g id="original"><rect x="0.75" y="0.75" width="1078.5" height="264.5" rx="0" fill="url(#base)" stroke="none" />
+  <rect x="1" y="1" width="1078" height="264" rx="16" fill="url(#grid)" stroke="none" />
+  <path d="M95 86H985" stroke="#3a4460" stroke-width="2" />
+  <path d="M95 86H985" stroke="#66e3c4" stroke-width="3" class="flow" stroke-dasharray="14 166" />
+  <path d="M88 190L95 182L102 190" stroke="#66e3c4" stroke-width="2" />
+  <rect x="385" y="204" width="310" height="41" rx="18" fill="#172635" stroke="#284553" />
+  <text x="540" y="231" font-size="17" fill="#66e3c4" class="mono" text-anchor="middle">Metrics → next release</text>
+  <g transform="translate(95 86)">
+    <text x="0" y="-52" font-size="15" fill="#a8b2c8" text-anchor="middle" class="mono">01</text>
+    <circle cx="0" cy="0" r="35" fill="#1a1e32" stroke="#494d73" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#66e3c4" class="ping" opacity="0" style="animation-delay:0s" stroke-width="2" />
+    <path d="M-10-10v20m0-5Q10 5 10-9 M-10-10a4 4 0 1 0-.01 0M10-9a4 4 0 1 0-.01 0M-10 18a4 4 0 1 0-.01 0" stroke="#b3a3ff" stroke-width="2.5" />
+    <text x="0" y="66" font-size="22" fill="#f1f3ff" text-anchor="middle" font-weight="650">Source</text>
+    <text x="0" y="92" font-size="18" fill="#a8b2c8" text-anchor="middle">Git &amp; PRs</text>
+  </g>
+  <g transform="translate(273 86)">
+    <text x="0" y="-52" font-size="15" fill="#a8b2c8" text-anchor="middle" class="mono">02</text>
+    <circle cx="0" cy="0" r="35" fill="#1a1e32" stroke="#494d73" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#66e3c4" class="ping" opacity="0" style="animation-delay:1.5s" stroke-width="2" />
+    <path d="M-5-9L9 0L-5 9ZM0-18a18 18 0 1 0 .01 0" stroke="#b3a3ff" stroke-width="2.5" />
+    <text x="0" y="66" font-size="22" fill="#f1f3ff" text-anchor="middle" font-weight="650">Build</text>
+    <text x="0" y="92" font-size="18" fill="#a8b2c8" text-anchor="middle">Actions</text>
+  </g>
+  <g transform="translate(451 86)">
+    <text x="0" y="-52" font-size="15" fill="#a8b2c8" text-anchor="middle" class="mono">03</text>
+    <circle cx="0" cy="0" r="35" fill="#1a1e32" stroke="#494d73" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#66e3c4" class="ping" opacity="0" style="animation-delay:3s" stroke-width="2" />
+    <path d="M-16-13L0-18L16-13V-2Q16 10 0 18Q-16 10-16-2ZM-7 0L-2 5L8-6" stroke="#b3a3ff" stroke-width="2.5" />
+    <text x="0" y="66" font-size="22" fill="#f1f3ff" text-anchor="middle" font-weight="650">Check</text>
+    <text x="0" y="92" font-size="18" fill="#a8b2c8" text-anchor="middle">SonarQube</text>
+  </g>
+  <g transform="translate(629 86)">
+    <text x="0" y="-52" font-size="15" fill="#a8b2c8" text-anchor="middle" class="mono">04</text>
+    <circle cx="0" cy="0" r="35" fill="#1a1e32" stroke="#494d73" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#66e3c4" class="ping" opacity="0" style="animation-delay:4.5s" stroke-width="2" />
+    <path d="M-16-9L0-17L16-9V9L0 17L-16 9ZM-16-9L0 0L16-9M0 0V17M-8-13L8-5V2" stroke="#b3a3ff" stroke-width="2.5" />
+    <text x="0" y="66" font-size="22" fill="#f1f3ff" text-anchor="middle" font-weight="650">Package</text>
+    <text x="0" y="92" font-size="18" fill="#a8b2c8" text-anchor="middle">Docker · JAR</text>
+  </g>
+  <g transform="translate(807 86)">
+    <text x="0" y="-52" font-size="15" fill="#a8b2c8" text-anchor="middle" class="mono">05</text>
+    <circle cx="0" cy="0" r="35" fill="#1a1e32" stroke="#494d73" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#66e3c4" class="ping" opacity="0" style="animation-delay:6s" stroke-width="2" />
+    <path d="M-17-14H17V-2H-17ZM-17 3H17V15H-17ZM-11-8H-8M-11 9H-8" stroke="#b3a3ff" stroke-width="2.5" />
+    <text x="0" y="66" font-size="22" fill="#f1f3ff" text-anchor="middle" font-weight="650">Deploy</text>
+    <text x="0" y="92" font-size="18" fill="#a8b2c8" text-anchor="middle">Nginx</text>
+  </g>
+  <g transform="translate(985 86)">
+    <text x="0" y="-52" font-size="15" fill="#a8b2c8" text-anchor="middle" class="mono">06</text>
+    <circle cx="0" cy="0" r="35" fill="#1a1e32" stroke="#494d73" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#66e3c4" class="ping" opacity="0" style="animation-delay:7.5s" stroke-width="2" />
+    <path d="M-19 1H-10L-5-11L3 14L9-3L12 1H19" stroke="#66e3c4" stroke-width="2.5" />
+    <text x="0" y="66" font-size="22" fill="#f1f3ff" text-anchor="middle" font-weight="650">Monitor</text>
+    <text x="0" y="92" font-size="18" fill="#a8b2c8" text-anchor="middle">Grafana</text>
+  </g>
+</g></defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes flow{to{stroke-dashoffset:-180}} .flow{animation:flow 5s linear infinite}
+    @keyframes ping{0%,18%,100%{opacity:0}5%,12%{opacity:1}} .ping{animation:ping 9s linear infinite}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="540" height="388" rx="14" fill="#141724" /><svg x="0" y="0" width="540" height="182" viewBox="0 0 540 182" overflow="hidden"><use href="#original" /></svg><svg x="0" y="194" width="540" height="191" viewBox="540 0 540 191" overflow="hidden"><use href="#original" /></svg><rect x="1" y="1" width="538" height="386" rx="14" fill="none" stroke="#30354a" /></svg>

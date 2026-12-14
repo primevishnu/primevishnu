@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="752" viewBox="0 0 480 752" role="img" aria-label="GitHub activity through 2026-12-14" fill="#e9ebf8" font-size="18" font-family="Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="area" x2="0" y2="1"><stop stop-color="#66e3c4" stop-opacity=".35" /><stop offset="1" stop-color="#66e3c4" stop-opacity=".02" /></linearGradient>
+  <g id="original"><rect x="1" y="1" width="958" height="374" rx="0" fill="#141724" stroke="none" />
+  <path d="M1 108H959M475 108V376M500 308H930M500 255H930M500 202H930" stroke="#30354a" />
+  <text x="30" y="148" class="title">Languages by code size</text>
+  <text x="510" y="148" class="title">Weekly commits</text>
+  <text x="510" y="345" class="label">22 Sep</text>
+  <text x="924" y="345" text-anchor="end" class="label">14 Dec</text>
+  <text x="30" y="40" class="label">On GitHub since</text>
+  <text x="30" y="83" class="value">2020</text>
+  <text x="265" y="40" class="label">Original repos</text>
+  <text x="265" y="83" class="value">4</text>
+  <text x="500" y="40" class="label">Followers</text>
+  <text x="500" y="83" class="value">2</text>
+  <text x="735" y="40" class="label">Commits in 12 weeks</text>
+  <text x="735" y="83" class="value">16</text>
+  <text x="30" y="188">JavaScript</text>
+  <rect x="193" y="177" width="163" height="9" rx="4" fill="#2d3249" />
+  <rect class="grow" x="193" y="177" width="78.04" height="9" rx="4" fill="#b3a3ff" />
+  <text x="435" y="188" text-anchor="end" fill="#b3a3ff">47.9%</text>
+  <text x="30" y="219">Java</text>
+  <rect x="193" y="208" width="163" height="9" rx="4" fill="#2d3249" />
+  <rect class="grow" x="193" y="208" width="26.10" height="9" rx="4" fill="#66e3c4" />
+  <text x="435" y="219" text-anchor="end" fill="#66e3c4">16.0%</text>
+  <text x="30" y="250">CSS</text>
+  <rect x="193" y="239" width="163" height="9" rx="4" fill="#2d3249" />
+  <rect class="grow" x="193" y="239" width="20.73" height="9" rx="4" fill="#83bfff" />
+  <text x="435" y="250" text-anchor="end" fill="#83bfff">12.7%</text>
+  <text x="30" y="281">Python</text>
+  <rect x="193" y="270" width="163" height="9" rx="4" fill="#2d3249" />
+  <rect class="grow" x="193" y="270" width="16.97" height="9" rx="4" fill="#dbb0fa" />
+  <text x="435" y="281" text-anchor="end" fill="#dbb0fa">10.4%</text>
+  <text x="30" y="312">HTML</text>
+  <rect x="193" y="301" width="163" height="9" rx="4" fill="#2d3249" />
+  <rect class="grow" x="193" y="301" width="12.07" height="9" rx="4" fill="#98b2ee" />
+  <text x="435" y="312" text-anchor="end" fill="#98b2ee">7.4%</text>
+  <text x="30" y="343">C++</text>
+  <rect x="193" y="332" width="163" height="9" rx="4" fill="#2d3249" />
+  <rect class="grow" x="193" y="332" width="8.79" height="9" rx="4" fill="#a4dfdc" />
+  <text x="435" y="343" text-anchor="end" fill="#a4dfdc">5.4%</text>
+  <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 308 L733 308 L768 261 L803 308 L838 308 L873 203 L908 273 V308 H523 Z" fill="url(#area)" />
+  <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 308 L733 308 L768 261 L803 308 L838 308 L873 203 L908 273" stroke="#66e3c4" fill="none" stroke-width="3" stroke-linejoin="round" />
+  <circle cx="523" cy="308" r="4.5" fill="#66e3c4" />
+  <circle cx="558" cy="308" r="4.5" fill="#66e3c4" />
+  <circle cx="593" cy="308" r="4.5" fill="#66e3c4" />
+  <circle cx="628" cy="308" r="4.5" fill="#66e3c4" />
+  <circle cx="663" cy="308" r="4.5" fill="#66e3c4" />
+  <circle cx="698" cy="308" r="4.5" fill="#66e3c4" />
+  <circle cx="733" cy="308" r="4.5" fill="#66e3c4" />
+  <circle cx="768" cy="261" r="4.5" fill="#66e3c4" />
+  <text x="768" y="247" text-anchor="middle" font-size="15">4</text>
+  <circle cx="803" cy="308" r="4.5" fill="#66e3c4" />
+  <circle cx="838" cy="308" r="4.5" fill="#66e3c4" />
+  <circle cx="873" cy="203" r="4.5" fill="#66e3c4" />
+  <text x="873" y="189" text-anchor="middle" font-size="15">9</text>
+  <circle cx="908" cy="273" r="4.5" fill="#66e3c4" />
+  <text x="908" y="259" text-anchor="middle" font-size="15">3</text>
+</g></defs>
+  <style>
+    .value{font-size:34px;font-weight:650}.label{fill:#b6bed4}.title{fill:#b3a3ff;font-weight:600;font-size:20px}
+    @keyframes grow{from{transform:scaleX(.4)}}
+    @media(prefers-reduced-motion:no-preference){.grow{transform-origin:193px 0;animation:grow 1s ease-out}}
+  </style>
+  <rect width="480" height="752" rx="14" fill="#141724" /><svg x="0" y="0" width="475" height="108" viewBox="0 0 475 108" overflow="hidden"><use href="#original" /></svg><svg x="0" y="108" width="480" height="108" viewBox="470 0 480 108" overflow="hidden"><use href="#original" /></svg><svg x="0" y="216" width="475" height="268" viewBox="0 108 475 268" overflow="hidden"><use href="#original" /></svg><svg x="0" y="484" width="480" height="268" viewBox="477 108 480 268" overflow="hidden"><use href="#original" /></svg><rect x="1" y="1" width="478" height="750" rx="14" fill="none" stroke="#30354a" /></svg>

@@ -11,6 +11,7 @@ on:
     paths:
       - "README.md"
       - "scripts/update_stats.py"
+      - "scripts/mobile.py"
       - ".github/workflows/update-profile.yml"
 
 permissions:
@@ -26,8 +27,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%236b47cf&color_dots=%23ebedf0,%23c9f5e8,%2386dfce,%233ea499,%23177167
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23b3a3ff&color_dots=%23181d2c,%2323434c,%232d736d,%2343af99,%2366e3c4
 
       - name: Publish snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
@@ -59,7 +60,7 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/live-telemetry.svg README.md
+            git add assets/live-telemetry.svg assets/mobile/live-telemetry.svg README.md
             git commit -m "chore: sync live GitHub telemetry [skip ci]"
             git push
           else

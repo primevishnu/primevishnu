@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="604" viewBox="0 0 512 604" role="img" aria-label="Cloud, delivery, observability, databases and languages" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cloud, delivery, observability, databases and languages</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#10121b" />
+      <stop offset="1" stop-color="#151828" />
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ac96ff" />
+      <stop offset=".56" stop-color="#88b5ff" />
+      <stop offset="1" stop-color="#61e9c5" />
+    </linearGradient>
+  <g id="original"><rect x="0.75" y="0.75" width="1022.5" height="300.5" rx="0" fill="url(#base)" stroke="none" />
+  <g transform="translate(0 0)">
+    <g transform="translate(39 42)">
+      <g transform="scale(.78)">
+        <path d="M-13 9a8 8 0 0 1-1-16 12 12 0 0 1 23-1A9 9 0 1 1 12 9Z" stroke="#b3a3ff" stroke-width="2.5" />
+      </g>
+    </g>
+    <text x="68" y="50" font-size="21" fill="#f1f3ff" font-weight="650">Cloud &amp; IaC</text>
+    <path d="M25 74H228" stroke="#353c54" stroke-width="2" />
+    <path d="M25 74H228" stroke="#b3a3ff" stroke-width="2" class="flow" stroke-dasharray="22 158" style="animation-delay:-0s" />
+    <text x="27" y="109" font-size="19" fill="#c7cde2">Azure · AWS</text>
+    <text x="27" y="141" font-size="19" fill="#c7cde2">Terraform</text>
+    <text x="27" y="173" font-size="19" fill="#c7cde2">VPC · VNets</text>
+    <text x="27" y="205" font-size="19" fill="#c7cde2">Entra ID · IAM</text>
+    <text x="27" y="237" font-size="19" fill="#c7cde2">RBAC · PIM</text>
+    <text x="27" y="269" font-size="19" fill="#c7cde2">OpenVPN</text>
+  </g>
+  <g transform="translate(256 0)">
+    <path d="M0 24V279" stroke="#30364a" stroke-width="1" />
+    <g transform="translate(39 42)">
+      <g transform="scale(.78)">
+        <path d="M-16-9L0-17L16-9V9L0 17L-16 9ZM-16-9L0 0L16-9M0 0V17M-8-13L8-5V2" stroke="#66e3c4" stroke-width="2.5" />
+      </g>
+    </g>
+    <text x="68" y="50" font-size="21" fill="#f1f3ff" font-weight="650">CI/CD &amp; edge</text>
+    <path d="M25 74H228" stroke="#353c54" stroke-width="2" />
+    <path d="M25 74H228" stroke="#66e3c4" stroke-width="2" class="flow" stroke-dasharray="22 158" style="animation-delay:-1s" />
+    <text x="27" y="109" font-size="19" fill="#c7cde2">GitHub Actions</text>
+    <text x="27" y="141" font-size="19" fill="#c7cde2">Self-hosted runners</text>
+    <text x="27" y="173" font-size="19" fill="#c7cde2">Docker · JARs</text>
+    <text x="27" y="205" font-size="19" fill="#c7cde2">SonarQube</text>
+    <text x="27" y="237" font-size="19" fill="#c7cde2">Cloudflare DNS</text>
+    <text x="27" y="269" font-size="19" fill="#c7cde2">Nginx</text>
+  </g>
+  <g transform="translate(512 0)">
+    <path d="M0 24V279" stroke="#30364a" stroke-width="1" />
+    <g transform="translate(39 42)">
+      <g transform="scale(.78)">
+        <path d="M-19 1H-10L-5-11L3 14L9-3L12 1H19" stroke="#b3a3ff" stroke-width="2.5" />
+      </g>
+    </g>
+    <text x="68" y="50" font-size="21" fill="#f1f3ff" font-weight="650">Observability</text>
+    <path d="M25 74H228" stroke="#353c54" stroke-width="2" />
+    <path d="M25 74H228" stroke="#b3a3ff" stroke-width="2" class="flow" stroke-dasharray="22 158" style="animation-delay:-2s" />
+    <text x="27" y="109" font-size="19" fill="#c7cde2">Prometheus</text>
+    <text x="27" y="141" font-size="19" fill="#c7cde2">Grafana · PromQL</text>
+    <text x="27" y="173" font-size="19" fill="#c7cde2">Node Exporter</text>
+    <text x="27" y="205" font-size="19" fill="#c7cde2">Micrometer</text>
+    <text x="27" y="237" font-size="19" fill="#c7cde2">Actuator</text>
+    <text x="27" y="269" font-size="19" fill="#c7cde2">RHEL · Ubuntu</text>
+  </g>
+  <g transform="translate(768 0)">
+    <path d="M0 24V279" stroke="#30364a" stroke-width="1" />
+    <g transform="translate(39 42)">
+      <g transform="scale(.78)">
+        <path d="M-15-10a15 6 0 1 0 30 0 15 6 0 1 0-30 0V10a15 6 0 0 0 30 0V-10M-15 0a15 6 0 0 0 30 0" stroke="#66e3c4" stroke-width="2.5" />
+      </g>
+    </g>
+    <text x="68" y="50" font-size="21" fill="#f1f3ff" font-weight="650">Data &amp; code</text>
+    <path d="M25 74H228" stroke="#353c54" stroke-width="2" />
+    <path d="M25 74H228" stroke="#66e3c4" stroke-width="2" class="flow" stroke-dasharray="22 158" style="animation-delay:-3s" />
+    <text x="27" y="109" font-size="19" fill="#c7cde2">Couchbase</text>
+    <text x="27" y="141" font-size="19" fill="#c7cde2">YugabyteDB</text>
+    <text x="27" y="173" font-size="19" fill="#c7cde2">Postgres · Kafka</text>
+    <text x="27" y="205" font-size="19" fill="#c7cde2">Python · Bash</text>
+    <text x="27" y="237" font-size="19" fill="#c7cde2">Java · JavaScript</text>
+    <text x="27" y="269" font-size="19" fill="#c7cde2">C++ · WebRTC</text>
+  </g>
+</g></defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes flow{to{stroke-dashoffset:-180}} .flow{animation:flow 5s linear infinite}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="512" height="604" rx="14" fill="#141724" /><svg x="0" y="0" width="512" height="302" viewBox="0 0 512 302" overflow="hidden"><use href="#original" /></svg><svg x="0" y="302" width="512" height="302" viewBox="512 0 512 302" overflow="hidden"><use href="#original" /></svg><rect x="1" y="1" width="510" height="602" rx="14" fill="none" stroke="#30354a" /></svg>

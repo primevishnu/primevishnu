@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="242" viewBox="0 0 360 242" role="img" aria-label="MirrorCall" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>MirrorCall</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#10121b" />
+      <stop offset="1" stop-color="#151828" />
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ac96ff" />
+      <stop offset=".56" stop-color="#88b5ff" />
+      <stop offset="1" stop-color="#61e9c5" />
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#9ba4df" stroke-opacity=".08" />
+    </pattern>
+  <g id="original"><rect x="0.75" y="0.75" width="358.5" height="352.5" rx="0" fill="url(#base)" stroke="none" />
+  <rect x="1" y="1" width="358" height="178" rx="16" fill="url(#grid)" stroke="none" />
+  <g transform="translate(180 96)">
+    <g transform="translate(0 -5)">
+      <path d="M-78 0H78" stroke="#454d70" stroke-width="2" />
+      <path d="M-78-6H82M82 6H-78" stroke="#66e3c4" stroke-width="3.5" stroke-dasharray="6 24" class="flow" />
+    </g>
+    <g transform="translate(-73 -5)">
+      <rect x="-36" y="-55" width="72" height="110" rx="11" fill="#191f34" stroke="#b3a3ff" stroke-width="2" />
+      <rect x="-30" y="-48" width="60" height="82" rx="6" fill="#10121c" stroke="none" />
+      <path d="M-9 44H9" stroke="#b3a3ff" stroke-width="3" />
+      <g class="flip">
+        <path d="M-18 15L3-11L19 15Z" stroke="#b3a3ff" stroke-width="1.2" fill="#b3a3ff" fill-opacity=".35" />
+        <circle cx="-10" cy="-18" r="6" fill="#b3a3ff" stroke="none" />
+      </g>
+    </g>
+    <g transform="translate(73 -5)">
+      <rect x="-36" y="-55" width="72" height="110" rx="11" fill="#191f34" stroke="#66e3c4" stroke-width="2" />
+      <rect x="-30" y="-48" width="60" height="82" rx="6" fill="#10121c" stroke="none" />
+      <path d="M-9 44H9" stroke="#66e3c4" stroke-width="3" />
+      <g class="flip">
+        <path d="M-18 15L3-11L19 15Z" stroke="#66e3c4" stroke-width="1.2" fill="#66e3c4" fill-opacity=".35" />
+        <circle cx="-10" cy="-18" r="6" fill="#66e3c4" stroke="none" />
+      </g>
+    </g>
+  </g>
+  <path d="M1 180H359" stroke="#30364a" stroke-width="1.5" />
+  <text x="180" y="229" font-size="36" fill="#f1f3ff" font-weight="650" text-anchor="middle">MirrorCall</text>
+  <text x="23" y="257" font-size="20" fill="#c1cadb">Mirror the outgoing video</text>
+  <text x="23" y="284" font-size="20" fill="#c1cadb">on an Android call.</text>
+  <text x="23" y="329" font-size="17" fill="#b3a3ff" class="mono">WebRTC  /  Camera2</text>
+</g></defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes flow{to{stroke-dashoffset:-180}} .flow{animation:flow 5s linear infinite}
+    @keyframes flip{0%,42%,100%{transform:scaleX(1)}50%,92%{transform:scaleX(-1)}}.flip{animation:flip 7s ease-in-out infinite}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="360" height="242" rx="14" fill="#141724" /><svg x="0" y="0" width="360" height="242" viewBox="0 0 360 242" overflow="hidden"><use href="#original" /></svg><rect x="1" y="1" width="358" height="240" rx="14" fill="none" stroke="#30354a" /></svg>

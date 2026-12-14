@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="522" viewBox="0 0 592 522" role="img" aria-label="Profile JSON and service map for primevishnu" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Profile JSON and service map for primevishnu</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1">
+      <stop stop-color="#10121b" />
+      <stop offset="1" stop-color="#151828" />
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#ac96ff" />
+      <stop offset=".56" stop-color="#88b5ff" />
+      <stop offset="1" stop-color="#61e9c5" />
+    </linearGradient>
+  <g id="original"><rect x="0.75" y="0.75" width="958.5" height="283.5" rx="0" fill="url(#base)" stroke="none" />
+  <rect x="1" y="1" width="958" height="41" rx="14" fill="#1b1e2e" stroke="none" />
+  <path d="M1 42H959M592 43V278" stroke="#31364e" stroke-width="1.5" />
+  <circle cx="24" cy="22" r="5" fill="#b3a3ff" stroke="none" />
+  <circle cx="42" cy="22" r="5" fill="#83bfff" stroke="none" />
+  <circle cx="60" cy="22" r="5" fill="#66e3c4" stroke="none" />
+  <text x="296" y="27" font-size="15" fill="#a8b2c8" text-anchor="middle" class="mono">primevishnu@infra   ~/profile   —   zsh</text>
+  <text x="26" y="78" font-size="18" fill="#f1f3ff" class="mono"><tspan fill="#66e3c4">❯</tspan> cat profile.json</text>
+  <text x="26" y="106" font-size="17" fill="#a8b2c8" class="mono">{</text>
+  <text x="48" y="131" font-size="17" fill="#f1f3ff" class="mono" style="animation-delay:0s"><tspan fill="#b3a3ff">"cloud"</tspan>: <tspan fill="#66e3c4">["Azure", "AWS", "Terraform"]</tspan>,</text>
+  <text x="48" y="156" font-size="17" fill="#f1f3ff" class="mono" style="animation-delay:0.16s"><tspan fill="#b3a3ff">"linux"</tspan>: <tspan fill="#66e3c4">["RHEL", "Ubuntu", "systemd"]</tspan>,</text>
+  <text x="48" y="181" font-size="17" fill="#f1f3ff" class="mono" style="animation-delay:0.32s"><tspan fill="#b3a3ff">"data"</tspan>: <tspan fill="#66e3c4">["Couchbase", "YugabyteDB", "Postgres"]</tspan>,</text>
+  <text x="48" y="206" font-size="17" fill="#f1f3ff" class="mono" style="animation-delay:0.48s"><tspan fill="#b3a3ff">"apps"</tspan>: <tspan fill="#66e3c4">["WebRTC", "Android", "Python"]</tspan></text>
+  <text x="26" y="231" font-size="17" fill="#a8b2c8" class="mono">}</text>
+  <text x="26" y="262" font-size="18" fill="#66e3c4" class="mono"><tspan fill="#66e3c4">❯</tspan><tspan class="pulse">▌</tspan></text>
+  <text x="620" y="78" font-size="16" fill="#a8b2c8" class="mono" letter-spacing="1">SERVICE MAP</text>
+  <path d="M627 106V251" stroke="#3a4266" stroke-width="2" />
+  <path d="M627 106V251" stroke="#66e3c4" stroke-width="3" stroke-dasharray="14 166" class="flow" />
+  <g transform="translate(627 110)">
+    <circle cx="0" cy="0" r="5" fill="#10121c" stroke="#b3a3ff" stroke-width="2.5" />
+    <text x="19" y="6" font-size="17" fill="#a8b2c8" class="mono">build</text>
+    <text x="302" y="6" font-size="18" fill="#f1f3ff" text-anchor="end" class="mono">Actions</text>
+  </g>
+  <g transform="translate(627 145)">
+    <circle cx="0" cy="0" r="5" fill="#10121c" stroke="#b3a3ff" stroke-width="2.5" />
+    <text x="19" y="6" font-size="17" fill="#a8b2c8" class="mono">package</text>
+    <text x="302" y="6" font-size="18" fill="#f1f3ff" text-anchor="end" class="mono">Docker</text>
+  </g>
+  <g transform="translate(627 180)">
+    <circle cx="0" cy="0" r="5" fill="#10121c" stroke="#b3a3ff" stroke-width="2.5" />
+    <text x="19" y="6" font-size="17" fill="#a8b2c8" class="mono">route</text>
+    <text x="302" y="6" font-size="18" fill="#f1f3ff" text-anchor="end" class="mono">Nginx</text>
+  </g>
+  <g transform="translate(627 215)">
+    <circle cx="0" cy="0" r="5" fill="#10121c" stroke="#b3a3ff" stroke-width="2.5" />
+    <text x="19" y="6" font-size="17" fill="#a8b2c8" class="mono">collect</text>
+    <text x="302" y="6" font-size="18" fill="#f1f3ff" text-anchor="end" class="mono">Prometheus</text>
+  </g>
+  <g transform="translate(627 250)">
+    <circle cx="0" cy="0" r="5" fill="#10121c" stroke="#66e3c4" stroke-width="2.5" />
+    <text x="19" y="6" font-size="17" fill="#a8b2c8" class="mono">inspect</text>
+    <text x="302" y="6" font-size="18" fill="#f1f3ff" text-anchor="end" class="mono">Grafana</text>
+  </g>
+</g></defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}} .pulse{animation:pulse 3s ease-in-out infinite}
+    @keyframes flow{to{stroke-dashoffset:-180}} .flow{animation:flow 5s linear infinite}
+    @keyframes appear{from{opacity:0;transform:translateY(3px)}} text[style]{animation:appear .42s backwards}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect width="592" height="522" rx="14" fill="#141724" /><svg x="0" y="0" width="591" height="284" viewBox="0 0 591 284" overflow="hidden"><use href="#original" /></svg><svg x="110" y="284" width="365" height="237" viewBox="594 45 365 237" overflow="hidden"><use href="#original" /></svg><rect x="1" y="1" width="590" height="520" rx="14" fill="none" stroke="#30354a" /></svg>

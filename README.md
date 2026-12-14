@@ -1,199 +1,160 @@
-<div align="center">
+<p align="center">
+  <a href="#terminal-whoami"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/hero-banner.svg" /><img src="./assets/hero-banner.svg" width="100%" alt="primevishnu · DevOps &amp; Cloud Engineer · 25+ services across 10 Linux nodes, self-hosted CI and Android apps" /></picture></a>
+</p>
 
-  <a href="https://github.com/primevishnu">
-    <img src="./assets/hero-banner.svg" width="100%" alt="primevishnu — DevOps & Cloud Engineer Animated Banner" />
-  </a>
-
-  <br/>
-
-  <!-- Quick-Jump Interactive Navigation -->
-  <p>
-    <a href="#terminal-whoami"><code>Terminal</code></a> ·
-    <a href="#production-pipeline"><code>CI/CD Pipeline</code></a> ·
-    <a href="#live-telemetry"><code>Live Telemetry</code></a> ·
-    <a href="#contribution-snake"><code>Contribution Snake</code></a> ·
-    <a href="#featured-builds"><code>Featured Builds</code></a> ·
-    <a href="#tech-arsenal"><code>Tech Arsenal</code></a> ·
-    <a href="#live-repo-radar"><code>Repositories</code></a>
-  </p>
-
-  <!-- GitHub Profile Badges -->
-  <p>
-    <a href="https://github.com/primevishnu?tab=repositories">
-      <img src="https://img.shields.io/badge/Repositories-primevishnu-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
-    </a>
-    <a href="https://github.com/primevishnu?tab=followers">
-      <img src="https://img.shields.io/github/followers/primevishnu?label=Followers&style=for-the-badge&color=10B981&labelColor=0F172A" alt="GitHub Followers" />
-    </a>
-  </p>
-
-</div>
-
----
+<p align="center">
+  <a href="#terminal-whoami">Terminal</a> &nbsp;·&nbsp;
+  <a href="#featured-builds">Projects</a> &nbsp;·&nbsp;
+  <a href="#production-pipeline">CI/CD</a> &nbsp;·&nbsp;
+  <a href="#tech-arsenal">Stack</a> &nbsp;·&nbsp;
+  <a href="#live-telemetry">Activity</a> &nbsp;·&nbsp;
+  <a href="#contribution-snake">Snake</a> &nbsp;·&nbsp;
+  <a href="#live-repo-radar">Repos</a>
+</p>
 
 <a id="terminal-whoami"></a>
 
-<div align="center">
-  <img src="./assets/terminal-whoami.svg" width="100%" alt="Interactive Terminal Session — primevishnu" />
-</div>
+I run Linux services, build deployment pipelines and look after databases. My side projects usually start with a question like *can a compass point to a friend?*
+
+<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/terminal-whoami.svg" /><img src="./assets/terminal-whoami.svg" width="100%" alt="Terminal showing my cloud, Linux, database and app tools alongside a map of the services in my delivery pipeline" /></picture></p>
 
 <details>
-<summary><b>⚡ Expand Engineering Profile &amp; Operating Philosophy</b></summary>
+<summary><b>Inside my setup</b> · Cloud, databases and automation</summary>
 
-<br/>
+I work across Azure and AWS, with 10 RHEL and Ubuntu nodes running more than 25 services. I use Terraform for infrastructure, Bash and Python for routine maintenance, and self-hosted runners for builds.
 
-- **Handle:** `primevishnu` · Hyderabad, India
-- **Focus:** DevOps, Cloud &amp; Database Infrastructure across **10 RHEL/Ubuntu Linux nodes**, **Microsoft Azure**, and **AWS** — keeping **25+ services** continuously live, monitored, and cost-efficient.
-- **Mindset:** *"I like to understand how a tool works under the hood before I rely on it, which helps me troubleshoot faster and design setups that hold up."*
-- **What I Build Outside Work:** Privacy-first P2P Android apps ([MirrorCall](https://github.com/primevishnu/mirrorcall), [Wayfarer](https://github.com/primevishnu/wayfarer)) and offline-first web/desktop utilities ([Playlist Analyzer](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player)).
+I like to understand how a tool works before I depend on it. For a slow API, that means following a request from Nginx to the application, checking JVM metrics and comparing those with what the database is doing.
 
 </details>
-
----
-
-<a id="production-pipeline"></a>
-
-## ⚙️ Production CI/CD &amp; Hybrid Cloud Flow
-
-<div align="center">
-  <img src="./assets/pipeline-architecture.svg" width="100%" alt="Animated DevOps CI/CD and Observability Pipeline" />
-</div>
-
-<details>
-<summary><b>🛠️ Inspect Production Infrastructure Breakdown (Click to expand)</b></summary>
-
-<br/>
-
-| Layer | Implementation &amp; Measurable Impact |
-| :--- | :--- |
-| **CI/CD &amp; Runners** | GitHub Actions workflows backed by a fleet of **self-hosted runners** — **$0 tooling cost**, **~60% faster deployments**, and **~50% shorter build queues**. |
-| **Code Quality Gates** | Integrated **SonarQube** static analysis on pull requests, reducing bugs and security issues reaching production by **~30%**. |
-| **Hosting &amp; Edge Routing** | **Nginx** reverse proxy paired with **Cloudflare DNS routing** (no static public IPs exposed) + self-healing `systemd` services for **25+ apps &amp; APIs**. |
-| **Observability Stack** | **Prometheus**, **Grafana**, **PromQL**, **Node Exporter**, **Spring Boot Actuator**, &amp; **Micrometer** — **~50% faster MTTR** and **~25% faster avg response times**. |
-| **Cloud &amp; IaC** | **Terraform** provisioning across **Azure** (VMs, VNets, VNet peering, NSGs, Azure Firewall, Entra ID, RBAC, PIM) and **AWS** (EC2, VPC, IAM, **OpenVPN** private access). |
-| **Linux &amp; Automation** | End-to-end administration of **10 RHEL &amp; Ubuntu servers**; **Bash &amp; Python** automation reducing routine admin toil by **~40%**. |
-
-</details>
-
----
-
-<a id="live-telemetry"></a>
-
-## 📊 Live Telemetry &amp; GitHub Metrics
-
-<div align="center">
-  <img src="./assets/live-telemetry.svg" width="100%" alt="Prometheus-Inspired Live GitHub Telemetry Dashboard" />
-</div>
-
----
-
-<a id="contribution-snake"></a>
-
-## 🐍 Contribution Activity Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated GitHub Contribution Snake" src="https://raw.githubusercontent.com/primevishnu/primevishnu/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-  <br/>
-  <sub>Auto-generated daily from live GitHub contributions via <a href="./.github/workflows/update-profile.yml"><code>update-profile.yml</code></a>.</sub>
-</div>
-
----
 
 <a id="featured-builds"></a>
 
-## 🚀 Featured Builds
+## Featured builds
 
-<div align="center">
-  <img src="./assets/featured-builds.svg" width="100%" alt="Animated Showcase of Featured Builds by primevishnu" />
-</div>
+<p align="center">
+  <a href="https://github.com/primevishnu/mirrorcall"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/mirrorcall.svg" /><img width="32%" src="./assets/mirrorcall.svg" alt="MirrorCall · Explore the Android video calling app on GitHub" /></picture></a>
+  <a href="https://github.com/primevishnu/wayfarer"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/wayfarer.svg" /><img width="32%" src="./assets/wayfarer.svg" alt="Wayfarer · Explore the private compass app on GitHub" /></picture></a>
+  <a href="https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/playlist.svg" /><img width="32%" src="./assets/playlist.svg" alt="Launch Playlist Analyzer in your browser" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/primevishnu/mirrorcall/releases">MirrorCall releases</a> &nbsp;·&nbsp;
+  <a href="https://github.com/primevishnu/wayfarer/releases">Wayfarer releases</a> &nbsp;·&nbsp;
+  <strong><a href="https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/">Launch Playlist Analyzer ↗</a></strong>
+</p>
 
 <details>
-<summary><b>📱 MirrorCall — Private P2P Android Video Calling (Native libwebrtc + Camera2)</b></summary>
+<summary><b>MirrorCall</b> · Flip the video the other person sees</summary>
 
-<br/>
+A two-person Android calling app. You can mirror your outgoing video mid-call, switch cameras or move the call into picture-in-picture.
 
-- **Repository:** [`primevishnu/mirrorcall`](https://github.com/primevishnu/mirrorcall) · [Latest Release](https://github.com/primevishnu/mirrorcall/releases/latest)
-- **What it solves:** Private two-person Android video calls with **on-the-fly camera flip / mirroring** — no accounts, phone numbers, or root required.
-- **Under the hood:**
-  - Native Google `libwebrtc` + custom `Camera2` capturer sustaining high-FPS capture (`H.264` preferred / `VP8` fallback, `DTLS-SRTP` encrypted media &amp; data channel).
-  - Supports serverless manual `MC1` code exchange OR optional self-hosted signaling via **Node/Docker (`coturn` + Caddy)** or **Cloudflare Worker Durable Objects + TURN**.
-  - Android Picture-in-Picture, audio-output routing, notification call actions, and bounded diagnostics logs.
+- **Media** · A custom Camera2 capturer feeds native WebRTC. The app prefers H.264 and falls back to VP8.
+- **Pairing** · Exchange an `MC1` code by hand or run your own signaling service with Node and Docker, or Cloudflare Workers.
+- **Transport** · DTLS-SRTP for media, with TURN for calls that need a relay.
+
+[Source code](https://github.com/primevishnu/mirrorcall) · [Android releases](https://github.com/primevishnu/mirrorcall/releases)
 
 </details>
 
 <details>
-<summary><b>🧭 Wayfarer — End-to-End Encrypted Private Atlas for Two (~45 KB APK)</b></summary>
+<summary><b>Wayfarer</b> · A compass for two people</summary>
 
-<br/>
+While two people share their locations, a compass needle points toward the other person. I built the map like an old paper atlas.
 
-- **Repository:** [`primevishnu/wayfarer`](https://github.com/primevishnu/wayfarer) · [Latest Release](https://github.com/primevishnu/wayfarer/releases/latest)
-- **What it solves:** Private two-person location sharing styled like a vintage chart room — parchment UI, serif typography, and a live compass needle pointing toward your companion.
-- **Under the hood:**
-  - Pure Java Android client (~45 KB, zero external libraries) + shared `server/core.mjs` running on **Node** or **Cloudflare Workers**.
-  - Every coordinate is encrypted on-device with **AES-256-GCM** using a key shared only inside a single-use 15-minute invitation.
-  - Keys protected with **Android Keystore**; server stores zero location history and deletes the latest encrypted payload immediately when sharing stops.
+- **Android** · A Java client with no external libraries and an APK of about 45 KB.
+- **Sharing** · A single-use invitation expires after 15 minutes. The phone encrypts coordinates with AES-256-GCM and protects keys with Android Keystore.
+- **Backend** · Node and Cloudflare Workers share the same server code. It keeps the latest encrypted reading and deletes it when sharing stops.
+
+[Source code](https://github.com/primevishnu/wayfarer) · [Android releases](https://github.com/primevishnu/wayfarer/releases)
 
 </details>
 
 <details>
-<summary><b>🎬 Playlist Analyzer — Local-First Video Player &amp; Study Scheduler (7 Themes)</b></summary>
+<summary><b>Playlist Analyzer</b> · Local video player, study planner and seven themes</summary>
 
-<br/>
+[Open the player](https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/) and pick a video folder. Choose a playback speed to see how much time is left, then set a deadline or a daily study goal.
 
-- **Repository:** [`primevishnu/Local-Playlist-Length-Calculator-player`](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player)
-- **What it solves:** Instant local course folder scanning, custom playback speed studio (`0.25x–16x` with per-video speed pinning), study schedule forecasts, and cinema-grade playback with zero uploads.
-- **Under the hood:**
-  - Dual-mode persistence: Python stdlib HTTP server (`server.py`) backed by **SQLite 3 WAL**, with automatic **Browser IndexedDB** fallback when opened directly via `file://`.
-  - Picks up `yt-dlp` `.info.json` metadata sidecars, flags likely duplicate videos, and ships 7 built-in visual themes (*Leonardo, Sistine, Orbit, Afterglow, Folio, Signal, Pearl*).
+- **Playback** · Pin speeds per video, resume from a bookmark and keep notes alongside your playlist.
+- **Library** · Scan nested folders, read `yt-dlp` metadata and flag likely duplicates.
+- **Storage** · Videos stay on your device. The web app saves progress in this browser using IndexedDB. The desktop version uses Python and SQLite.
+- **Themes** · Leonardo, Sistine, Orbit, Afterglow, Folio, Signal and Pearl.
+
+[Launch in browser](https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/) · [Source and desktop setup](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player)
 
 </details>
 
----
+<a id="production-pipeline"></a>
+
+## CI/CD pipeline
+
+<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/pipeline-architecture.svg" /><img src="./assets/pipeline-architecture.svg" width="100%" alt="Git pull requests flow through GitHub Actions, SonarQube, Docker or JAR packaging, Nginx and Grafana. Monitoring informs the next release." /></picture></p>
+
+<details>
+<summary><b>Follow a deployment</b> · From a pull request to a running service</summary>
+
+1. **Build** · GitHub Actions runs on self-hosted Linux runners. SonarQube checks the pull request before packaging.
+2. **Package** · Build a Docker image, a Spring Boot JAR or a React bundle depending on the service.
+3. **Deploy** · Cloudflare handles DNS, Nginx routes requests and `systemd` restarts failed services.
+4. **Observe** · Node Exporter collects host metrics. Spring Boot Actuator and Micrometer expose application metrics. Prometheus collects them and Grafana shows both views together.
+
+**What changed** · On this setup, self-hosting cut build queues by about half and reduced deployment time by roughly 60%. The monitoring changes cut recovery time by about half.
+
+</details>
 
 <a id="tech-arsenal"></a>
 
-## 🧰 Engineering Arsenal
+## Tech stack
 
-<div align="center">
-  <img src="./assets/tech-orbit.svg" width="100%" alt="Animated Technology Stack Matrix" />
-</div>
+<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/tech-orbit.svg" /><img src="./assets/tech-orbit.svg" width="100%" alt="Azure, AWS, Terraform, GitHub Actions, Docker, Linux, Prometheus, Grafana, databases, Java, Python and WebRTC" /></picture></p>
 
 <details>
-<summary><b>🔍 View Complete Skill &amp; Database Ecosystem</b></summary>
+<summary><b>More tools</b> · Networking, data platforms and development</summary>
 
-<br/>
-
-- **Cloud &amp; Networking:** Microsoft Azure (VMs, VNets, VNet Peering, NSGs, Azure Firewall, Entra ID, RBAC, PIM), AWS (EC2, VPC, Security Groups, IAM), Terraform, OpenVPN, Nginx, Cloudflare DNS &amp; routing, TCP/IP.
-- **CI/CD &amp; Containers:** GitHub Actions, Self-Hosted Runners, Docker, SonarQube, Spring Boot &amp; React artifact packaging, `systemd`.
-- **Observability &amp; OS:** Prometheus, Grafana, PromQL, Node Exporter, Spring Boot Actuator, Micrometer, RHEL, Ubuntu, Bash, Python.
-- **Databases &amp; Data Platforms:** Couchbase Server 8.0 &amp; Capella (multi-node setup, administration), YugabyteDB, PostgreSQL, MySQL, Oracle, Redis, Aerospike, Cassandra / Debezium / Kafka CDC pipelines.
-- **Application Development:** Python, Java, JavaScript, C++ (`libwebrtc` / Android `Camera2`), HTML/CSS, SQLite, IndexedDB.
+- **Cloud** · Azure VMs, VNets, peering, NSGs, Azure Firewall, Entra ID, RBAC and PIM. AWS EC2, VPC, security groups and IAM.
+- **Networking** · OpenVPN, Nginx, Cloudflare DNS and TCP/IP.
+- **Databases** · Couchbase Server 8.0, Capella, YugabyteDB, PostgreSQL, MySQL, Oracle, Redis, Aerospike and Cassandra.
+- **Data pipelines** · Debezium and Kafka for change data capture.
+- **Development** · Python, Bash, Java, JavaScript, C++, Android Camera2, WebRTC, HTML, CSS, SQLite and IndexedDB.
 
 </details>
 
----
+<a id="live-telemetry"></a>
+
+## GitHub activity
+
+<p><a href="https://github.com/primevishnu?tab=repositories"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/live-telemetry.svg" /><img src="./assets/live-telemetry.svg" width="100%" alt="GitHub statistics, language share by bytes and weekly commits on the default branches of my original public projects" /></picture></a></p>
+
+<a id="contribution-snake"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/primevishnu/primevishnu/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+<details>
+<summary><b>How the charts work</b> · Data sources and updates</summary>
+
+The dashboard uses GitHub’s language byte counts and groups commits on the default branches into seven-day periods ending today (UTC). It excludes forks and this profile repository. The snake follows the separate contribution calendar on my GitHub account.
+
+[Stats generator](./scripts/update_stats.py) · [Daily workflow](./.github/workflows/update-profile.yml) · [Followers](https://github.com/primevishnu?tab=followers)
+
+</details>
 
 <a id="live-repo-radar"></a>
 
-## 📡 Live Repository Radar
+## Recently updated
 
 <!-- LIVE_ACTIVITY:START -->
-| Repository | Primary Stack | Summary | Stars | Updated |
-| :--- | :--- | :--- | :---: | :---: |
-| [**Local-Playlist-Length-Calculator-player**](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player) | `JavaScript` | calculates playlist lengths, plays videos and tracks progress. | 0 | `2026-12-14` |
-| [**mirrorcall**](https://github.com/primevishnu/mirrorcall) | `JavaScript` | Private, two-person Android video calls with on-the-fly camera flip/mirroring for the ones who are chopped when viewed mirrored. | 0 | `2026-11-16` |
-| [**wayfarer**](https://github.com/primevishnu/wayfarer) | `Java` | A private atlas for two - encrypted, peer-to-peer location sharing Android app and private server. | 0 | `2026-11-16` |
-| [**ARRAYSORT**](https://github.com/primevishnu/ARRAYSORT) | `HTML` | Experimental utility repository. | 0 | `2021-06-03` |
 
-<sub>Last live telemetry sync: <code>2026-12-14 05:20 UTC</code> · Auto-updated by GitHub Actions</sub>
+| Repository | Language | Last push |
+| :-- | :-- | --: |
+| [Playlist Analyzer](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player) | JavaScript | 2026-12-14 |
+| [MirrorCall](https://github.com/primevishnu/mirrorcall) | JavaScript | 2026-11-16 |
+| [Wayfarer](https://github.com/primevishnu/wayfarer) | Java | 2026-11-16 |
+| [ArraySort](https://github.com/primevishnu/ARRAYSORT) | HTML | 2021-06-03 |
+
 <!-- LIVE_ACTIVITY:END -->
 
----
+[All repositories →](https://github.com/primevishnu?tab=repositories)
 
-<div align="center">
-  <img src="./assets/footer-wave.svg" width="100%" alt="Animated Signal Footer Banner" />
-</div>
+<p><a href="#terminal-whoami"><img src="./assets/footer-wave.svg" width="100%" alt="Thanks for stopping by · Back to the terminal" /></a></p>
