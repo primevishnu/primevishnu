@@ -14,14 +14,11 @@
     <a href="#contribution-snake"><code>Contribution Snake</code></a> ·
     <a href="#featured-builds"><code>Featured Builds</code></a> ·
     <a href="#tech-arsenal"><code>Tech Arsenal</code></a> ·
-    <a href="#certifications--education"><code>Certifications</code></a>
+    <a href="#live-repo-radar"><code>Repositories</code></a>
   </p>
 
-  <!-- Social & Live Profile Badges -->
+  <!-- GitHub Profile Badges -->
   <p>
-    <a href="https://www.linkedin.com/in/vishnu-sai-s-772332202" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
     <a href="https://github.com/primevishnu?tab=repositories">
       <img src="https://img.shields.io/badge/Repositories-primevishnu-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
     </a>
@@ -180,25 +177,7 @@
 
 ---
 
-<a id="certifications--education"></a>
-
-## 🏅 Verified Certifications &amp; Education
-
-<details open>
-<summary><b>📜 Credentials &amp; Academic Background</b></summary>
-
-<br/>
-
-- **Couchbase Certified Professional Administrator** *(Server)*
-- **Couchbase Certified Associate** &amp; **Capella Administrator Certificate**
-- **YugabyteDB Administrator:** DBA Fundamentals
-- **YugabyteDB Practitioner:** Basics of Distributed SQL
-- **HackerRank:** Problem Solving (Basic) &amp; Python (Basic)
-- **B.Tech in Computer Science** — Narayana Engineering College *(2018 – 2022)*
-
-</details>
-
----
+<a id="live-repo-radar"></a>
 
 ## 📡 Live Repository Radar
 
