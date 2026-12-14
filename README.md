@@ -53,7 +53,7 @@ Somewhere along the way, a calculator grew a video player and an entire Renaissa
 <img src="./assets/valley.svg" width="100%" alt="A moonlit lake with a lighthouse, a cabin and an observatory. The clockwork moth hovers above the lit building." />
 
 <!-- FLIGHT:START -->
-**At the cabin** · The kettle’s on. Nobody’s flown the moth yet.
+**At the lighthouse** · The keeper saw a tiny pair of wings in the beam. · 1 flight so far.
 <!-- FLIGHT:END -->
 
 <p align="center">
