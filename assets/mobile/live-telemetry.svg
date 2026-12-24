@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="752" viewBox="0 0 480 752" role="img" aria-label="GitHub activity through 2026-12-23" fill="#e9ebf8" font-size="18" font-family="Segoe UI, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="752" viewBox="0 0 480 752" role="img" aria-label="GitHub activity through 2026-12-24" fill="#e9ebf8" font-size="18" font-family="Segoe UI, sans-serif">
   <defs>
     <linearGradient id="area" x2="0" y2="1"><stop stop-color="#66e3c4" stop-opacity=".35" /><stop offset="1" stop-color="#66e3c4" stop-opacity=".02" /></linearGradient>
   <g id="original"><rect x="1" y="1" width="958" height="374" rx="0" fill="#141724" stroke="none" />
   <path d="M1 108H959M475 108V376M500 308H930M500 255H930M500 202H930" stroke="#30354a" />
   <text x="30" y="148" class="title">Languages by code size</text>
   <text x="510" y="148" class="title">Weekly commits</text>
-  <text x="510" y="345" class="label">01 Oct</text>
-  <text x="924" y="345" text-anchor="end" class="label">23 Dec</text>
+  <text x="510" y="345" class="label">02 Oct</text>
+  <text x="924" y="345" text-anchor="end" class="label">24 Dec</text>
   <text x="30" y="40" class="label">On GitHub since</text>
   <text x="30" y="83" class="value">2020</text>
   <text x="265" y="40" class="label">Original repos</text>
@@ -39,8 +39,8 @@
   <rect x="193" y="332" width="163" height="9" rx="4" fill="#2d3249" />
   <rect class="grow" x="193" y="332" width="8.30" height="9" rx="4" fill="#a4dfdc" />
   <text x="435" y="343" text-anchor="end" fill="#a4dfdc">5.1%</text>
-  <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 308 L733 261 L768 308 L803 308 L838 203 L873 250 L908 308 V308 H523 Z" fill="url(#area)" />
-  <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 308 L733 261 L768 308 L803 308 L838 203 L873 250 L908 308" stroke="#66e3c4" fill="none" stroke-width="3" stroke-linejoin="round" />
+  <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 308 L733 261 L768 308 L803 203 L838 308 L873 250 L908 308 V308 H523 Z" fill="url(#area)" />
+  <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 308 L733 261 L768 308 L803 203 L838 308 L873 250 L908 308" stroke="#66e3c4" fill="none" stroke-width="3" stroke-linejoin="round" />
   <circle cx="523" cy="308" r="4.5" fill="#66e3c4" />
   <circle cx="558" cy="308" r="4.5" fill="#66e3c4" />
   <circle cx="593" cy="308" r="4.5" fill="#66e3c4" />
@@ -50,9 +50,9 @@
   <circle cx="733" cy="261" r="4.5" fill="#66e3c4" />
   <text x="733" y="247" text-anchor="middle" font-size="15">4</text>
   <circle cx="768" cy="308" r="4.5" fill="#66e3c4" />
-  <circle cx="803" cy="308" r="4.5" fill="#66e3c4" />
-  <circle cx="838" cy="203" r="4.5" fill="#66e3c4" />
-  <text x="838" y="189" text-anchor="middle" font-size="15">9</text>
+  <circle cx="803" cy="203" r="4.5" fill="#66e3c4" />
+  <text x="803" y="189" text-anchor="middle" font-size="15">9</text>
+  <circle cx="838" cy="308" r="4.5" fill="#66e3c4" />
   <circle cx="873" cy="250" r="4.5" fill="#66e3c4" />
   <text x="873" y="236" text-anchor="middle" font-size="15">5</text>
   <circle cx="908" cy="308" r="4.5" fill="#66e3c4" />
