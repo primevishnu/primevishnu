@@ -36,11 +36,10 @@ I like to understand how a tool works before I depend on it. For a slow API, tha
 ## Featured builds
 
 <p align="center">
-  <a href="https://github.com/primevishnu/mirrorcall"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/mirrorcall.svg" /><img width="48%" src="./assets/mirrorcall.svg" alt="MirrorCall · Explore the Android video calling app on GitHub" /></picture></a>
-  <a href="https://github.com/primevishnu/wayfarer"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/wayfarer.svg" /><img width="48%" src="./assets/wayfarer.svg" alt="Wayfarer · Explore the private compass app on GitHub" /></picture></a>
-  <br />
-  <a href="https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/playlist.svg" /><img width="48%" src="./assets/playlist.svg" alt="Launch Playlist Analyzer in your browser" /></picture></a>
-  <a href="https://github.com/primevishnu/BookForge"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/bookforge.svg" /><img width="48%" src="./assets/bookforge.svg" alt="BookForge · Explore the local e-book reader and converter on GitHub" /></picture></a>
+  <a href="https://github.com/primevishnu/mirrorcall"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/mirrorcall.svg" /><img width="24%" src="./assets/mirrorcall.svg" alt="MirrorCall · Explore the Android video calling app on GitHub" /></picture></a>
+  <a href="https://github.com/primevishnu/wayfarer"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/wayfarer.svg" /><img width="24%" src="./assets/wayfarer.svg" alt="Wayfarer · Explore the private compass app on GitHub" /></picture></a>
+  <a href="https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/playlist.svg" /><img width="24%" src="./assets/playlist.svg" alt="Launch Playlist Analyzer in your browser" /></picture></a>
+  <a href="https://github.com/primevishnu/BookForge"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/bookforge.svg" /><img width="24%" src="./assets/bookforge.svg" alt="BookForge · Explore the local e-book reader and converter on GitHub" /></picture></a>
 </p>
 
 <p align="center">
