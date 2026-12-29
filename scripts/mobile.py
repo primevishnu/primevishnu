@@ -27,16 +27,6 @@ def layout(name, width, height, windows):
         for path in content.findall(f"{{{NS}}}path"):
             if path.get("d", "").startswith("M95 86"):
                 path.set("d", "M95 86H985")
-    if name in {"mirrorcall", "wayfarer", "playlist", "bookforge"}:
-        title = content.find(f"{{{NS}}}text")
-        title.set("font-size", "36")
-        title.set("text-anchor", "middle")
-        title.set("x", "180")
-        title.set("y", "229")
-        title.text = "Playlist" if name == "playlist" else title.text
-        for arrow in content.findall(f"{{{NS}}}path"):
-            if arrow.get("d", "").startswith("M317"):
-                content.remove(arrow)
     ET.SubElement(root, "rect", width=str(width), height=str(height), rx="14", fill="#141724")
     for x, y, left, top, w, h in windows:
         part = ET.SubElement(root, "svg", x=str(x), y=str(y), width=str(w), height=str(h),
@@ -62,7 +52,7 @@ if __name__ == "__main__":
         (0, 0, 0, 0, 540, 182), (0, 194, 540, 0, 540, 191)])
     layout("terminal-whoami", 592, 522, [
         (0, 0, 0, 0, 591, 284), (110, 284, 594, 45, 365, 237)])
-    layout("hero-banner", 710, 745, [
-        (0, 0, 0, 0, 710, 278), (125, 278, 700, 12, 460, 337), (0, 615, 0, 278, 710, 130)])
-    for name in ("mirrorcall", "wayfarer", "playlist", "bookforge"):
-        layout(name, 360, 242, [(0, 0, 0, 0, 360, 242)])
+    layout("hero-banner", 680, 318, [(0, 0, 0, 0, 680, 318)])
+    # The project names are linked in the text directly below the illustrations.
+    for name in ("bookforge", "roadthrash", "playlist", "wayfarer", "mirrorcall"):
+        layout(name, 282, 178, [(0, 0, 39, 1, 282, 178)])

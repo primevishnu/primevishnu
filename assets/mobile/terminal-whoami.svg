@@ -22,7 +22,7 @@
   <text x="48" y="131" font-size="17" fill="#f1f3ff" class="mono" style="animation-delay:0s"><tspan fill="#b3a3ff">"cloud"</tspan>: <tspan fill="#66e3c4">["Azure", "AWS", "Terraform"]</tspan>,</text>
   <text x="48" y="156" font-size="17" fill="#f1f3ff" class="mono" style="animation-delay:0.16s"><tspan fill="#b3a3ff">"linux"</tspan>: <tspan fill="#66e3c4">["RHEL", "Ubuntu", "systemd"]</tspan>,</text>
   <text x="48" y="181" font-size="17" fill="#f1f3ff" class="mono" style="animation-delay:0.32s"><tspan fill="#b3a3ff">"data"</tspan>: <tspan fill="#66e3c4">["Couchbase", "YugabyteDB", "Postgres"]</tspan>,</text>
-  <text x="48" y="206" font-size="17" fill="#f1f3ff" class="mono" style="animation-delay:0.48s"><tspan fill="#b3a3ff">"apps"</tspan>: <tspan fill="#66e3c4">["WebRTC", "Android", "Python"]</tspan></text>
+  <text x="48" y="206" font-size="17" fill="#f1f3ff" class="mono" style="animation-delay:0.48s"><tspan fill="#b3a3ff">"apps"</tspan>: <tspan fill="#66e3c4">["Android", "WebRTC", "Python", "Rust"]</tspan></text>
   <text x="26" y="231" font-size="17" fill="#a8b2c8" class="mono">}</text>
   <text x="26" y="262" font-size="18" fill="#66e3c4" class="mono"><tspan fill="#66e3c4">❯</tspan><tspan class="pulse">▌</tspan></text>
   <text x="620" y="78" font-size="16" fill="#a8b2c8" class="mono" letter-spacing="1">SERVICE MAP</text>

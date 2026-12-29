@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="250" viewBox="0 0 360 250" role="img" aria-label="RoadThrash" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>RoadThrash</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#121425"/>
+      <stop offset="1" stop-color="#443166"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffca84"/>
+      <stop offset="1" stop-color="#ff7287"/>
+    </linearGradient>
+    <linearGradient id="tank" x2=".9" y2="1">
+      <stop stop-color="#b3a3ff"/>
+      <stop offset="1" stop-color="#636add"/>
+    </linearGradient>
+    <g id="wheel">
+      <circle r="25" fill="#10121b" stroke="#8abafa" stroke-width="2"/>
+      <circle r="17" stroke="#66e3c4" stroke-width="3"/>
+      <path d="M-16 0H16M-8-14L8 14M-8 14L8-14" stroke="#657297" stroke-width="3"/>
+      <circle r="5" fill="#e0edff"/>
+    </g>
+  </defs>
+  <style>
+    @keyframes road { to { stroke-dashoffset: -68 } }
+    @keyframes ride { 50% { transform: translateY(-2px) } }
+    @media (prefers-reduced-motion:no-preference) {
+      .lane { animation: road .65s linear infinite }
+      .bike { animation: ride 1.4s ease-in-out infinite }
+    }
+  </style>
+  <rect x="1" y="1" width="358" height="248" rx="17" fill="#141724" stroke="#30354a"/>
+  <path d="M1 18Q1 1 18 1H342Q359 1 359 18V131H1Z" fill="url(#sky)"/>
+  <circle cx="228" cy="78" r="55" fill="url(#sun)"/>
+  <path d="M173 80H283M174 89H282M177 99H279M182 109H274" stroke="#523565" stroke-width="3"/>
+  <path d="M1 97L64 58L95 81L122 63L184 113L237 105L288 69L312 80L359 49V135H1Z" fill="#383465"/>
+  <path d="M1 109L44 88L97 105L135 95L202 131L254 112L315 92L359 100V142H1Z" fill="#242448"/>
+  <path d="M1 128H359V180H1Z" fill="#171b31"/>
+  <path d="M1 131H359M1 177H359" stroke="#836bc0" stroke-width="2"/>
+  <path d="M358 159H2" class="lane" stroke="#b3a3ff" stroke-width="4" stroke-dasharray="42 26"/>
+  <ellipse cx="179" cy="147" rx="103" ry="6" fill="#080c18"/>
+  <path d="M49 92H99M62 100H85M42 109H74" stroke="#66e3c4" stroke-width="3"/>
+  <g class="bike">
+    <use href="#wheel" x="117" y="120"/>
+    <use href="#wheel" x="244" y="120"/>
+    <path d="M117 120L160 114L213 81L244 120M160 114L140 83" stroke="#c4d9f8" stroke-width="7"/>
+    <path d="M94 74L122 76L151 87L175 87Q190 61 215 72L226 81L198 130L160 130L140 99L107 88Z" fill="url(#tank)" stroke="#d5d2ff" stroke-width="2"/>
+    <path d="M159 94L206 86L189 116L171 120Z" fill="#141724"/>
+    <path d="M210 72L215 52L248 77L250 86L224 94Z" fill="#8688ff" stroke="#c7c5ff" stroke-width="2"/>
+    <path d="M231 79L248 82" stroke="#feffd6" stroke-width="5"/>
+    <path d="M100 81L111 84" stroke="#ff787a" stroke-width="5"/>
+    <path d="M185 50Q157 42 144 78L175 92L155 117M167 56L183 75L211 66" stroke="#13182c" stroke-width="15"/>
+    <path d="M145 66Q162 36 184 49M165 54L182 72L205 66" stroke="#66e3c4" stroke-width="5"/>
+    <circle cx="196" cy="41" r="16" fill="#16192a" stroke="#c2dcff" stroke-width="3"/>
+    <path d="M194 38L212 40L208 47L195 45Z" fill="#66e3c4"/>
+  </g>
+  <text x="180" y="226" fill="#f1f3ff" font-family="Segoe UI, sans-serif" font-size="34" font-weight="650" text-anchor="middle">RoadThrash</text>
+</svg>

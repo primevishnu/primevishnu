@@ -1,139 +1,88 @@
+<a id="profile-top"></a>
+
 <p align="center">
-  <a href="#terminal-whoami"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/hero-banner.svg" /><img src="./assets/hero-banner.svg" width="100%" alt="primevishnu · DevOps &amp; Cloud Engineer · Cloud infrastructure, CI/CD, databases and Android apps" /></picture></a>
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/hero-banner.svg" /><img src="./assets/hero-banner.svg" width="100%" alt="primevishnu · DevOps and cloud engineer in Hyderabad · Linux, databases and personal software projects" /></picture>
 </p>
 
 <p align="center">
-  <a href="#terminal-whoami">Terminal</a> &nbsp;·&nbsp;
   <a href="#featured-builds">Projects</a> &nbsp;·&nbsp;
-  <a href="#production-pipeline">CI/CD</a> &nbsp;·&nbsp;
-  <a href="#tech-arsenal">Stack</a> &nbsp;·&nbsp;
+  <a href="#production-pipeline">Infra</a> &nbsp;·&nbsp;
   <a href="#live-telemetry">Activity</a> &nbsp;·&nbsp;
-  <a href="#contribution-snake">Snake</a> &nbsp;·&nbsp;
-  <a href="#live-repo-radar">Repos</a>
+  <a href="#live-repo-radar">Releases</a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=primevishnu&amp;label=Profile%20views&amp;color=66e3c4&amp;labelColor=141724&amp;style=flat-square" alt="Profile views" />
-</p>
+I’m Vishnu, based in Hyderabad. I look after Linux servers, deployment pipelines and databases. I learn new tools by building things I want to use.
 
-<a id="terminal-whoami"></a>
-
-I work with Linux infrastructure, build deployment pipelines and manage databases. My side projects usually start with a question like *can a compass point to a friend?*
-
-<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/terminal-whoami.svg" /><img src="./assets/terminal-whoami.svg" width="100%" alt="Terminal showing my cloud, Linux, database and app tools alongside a map of the services in my delivery pipeline" /></picture></p>
-
-<details>
-<summary><b>Inside my setup</b> · Cloud, databases and automation</summary>
-
-I have hands-on experience across Azure and AWS infrastructure, RHEL and Ubuntu Linux administration, Terraform for provisioning, Bash and Python for automation, and self-hosted CI/CD runners.
-
-I like to understand how a tool works before I depend on it. For a slow API, that means following a request from Nginx to the application, checking JVM metrics and comparing those with what the database is doing.
-
-</details>
+One debugging session started on page 1,800. I jumped there in a long book and the reader froze. Now one of my BookForge tests stops the renderer mid-read and checks that I can still turn the page.
 
 <a id="featured-builds"></a>
 
 ## Featured builds
 
 <p align="center">
-  <a href="https://github.com/primevishnu/mirrorcall"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/mirrorcall.svg" /><img width="24%" src="./assets/mirrorcall.svg" alt="MirrorCall · Explore the Android video calling app on GitHub" /></picture></a>
-  <a href="https://github.com/primevishnu/wayfarer"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/wayfarer.svg" /><img width="24%" src="./assets/wayfarer.svg" alt="Wayfarer · Explore the private compass app on GitHub" /></picture></a>
-  <a href="https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/playlist.svg" /><img width="24%" src="./assets/playlist.svg" alt="Launch Playlist Analyzer in your browser" /></picture></a>
-  <a href="https://github.com/primevishnu/BookForge"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/bookforge.svg" /><img width="24%" src="./assets/bookforge.svg" alt="BookForge · Explore the local e-book reader and converter on GitHub" /></picture></a>
+  <a href="https://github.com/primevishnu/BookForge"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/bookforge.svg" /><img src="./assets/bookforge.svg" width="18%" alt="BookForge, Windows e-book reader" /></picture></a>
+  <a href="https://github.com/primevishnu/RoadThrash"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/roadthrash.svg" /><img src="./assets/roadthrash.svg" width="18%" alt="RoadThrash, Windows motorcycle racer" /></picture></a>
+  <a href="https://github.com/primevishnu/Local-Playlist-Length-Calculator-player"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/playlist.svg" /><img src="./assets/playlist.svg" width="18%" alt="Playlist Analyzer, local video player" /></picture></a>
+  <a href="https://github.com/primevishnu/wayfarer"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/wayfarer.svg" /><img src="./assets/wayfarer.svg" width="18%" alt="Wayfarer, shared Android compass" /></picture></a>
+  <a href="https://github.com/primevishnu/mirrorcall"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/mirrorcall.svg" /><img src="./assets/mirrorcall.svg" width="18%" alt="MirrorCall, Android video calling" /></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/primevishnu/mirrorcall/releases">MirrorCall releases</a> &nbsp;·&nbsp;
-  <a href="https://github.com/primevishnu/wayfarer/releases">Wayfarer releases</a> &nbsp;·&nbsp;
-  <strong><a href="https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/">Launch Playlist Analyzer ↗</a></strong> &nbsp;·&nbsp;
-  <a href="https://github.com/primevishnu/BookForge">BookForge</a>
-</p>
+**[BookForge](https://github.com/primevishnu/BookForge)** · A Windows reader that opens 67 file formats. Resume where you stopped, search a book or export to one of nine formats while you read. [Windows release](https://github.com/primevishnu/BookForge/releases/latest)
+
+**[RoadThrash](https://github.com/primevishnu/RoadThrash)** · An offline motorcycle racer for Windows. Ride through six landscapes, dodge traffic and race up to 120 AI rivals. [Screenshots](https://github.com/primevishnu/RoadThrash#screenshots) · [Build instructions](https://github.com/primevishnu/RoadThrash#build--verify)
+
+**[Playlist Analyzer](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player)** · Pick a local video folder, set the speed for each lesson and see how much to watch each day to finish on time. [Open the player](https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/)
+
+**[Wayfarer](https://github.com/primevishnu/wayfarer)** · A compass for two people. Each person chooses when to share, and the needle shows the direction and distance to the other phone. [Android release](https://github.com/primevishnu/wayfarer/releases/latest)
+
+**[MirrorCall](https://github.com/primevishnu/mirrorcall)** · A two-person Android video calling app. Flip the outgoing camera feed mid-call to change what the other person sees. [Android release](https://github.com/primevishnu/mirrorcall/releases/latest)
 
 <details>
-<summary><b>MirrorCall</b> · Flip the video the other person sees</summary>
+<summary><b>Inside the builds</b> · Five engineering decisions</summary>
 
-A two-person Android calling app. You can mirror your outgoing video mid-call, switch cameras or move the call into picture-in-picture.
-
-- **Media** · A custom Camera2 capturer feeds native WebRTC. The app prefers H.264 and falls back to VP8.
-- **Pairing** · Exchange an `MC1` code by hand or run your own signaling service with Node and Docker, or Cloudflare Workers.
-- **Transport** · DTLS-SRTP for media, with TURN for calls that need a relay.
-
-[Source code](https://github.com/primevishnu/mirrorcall) · [Android releases](https://github.com/primevishnu/mirrorcall/releases)
-
-</details>
-
-<details>
-<summary><b>Wayfarer</b> · A compass for two people</summary>
-
-While two people share their locations, a compass needle points toward the other person. I built the map like an old paper atlas.
-
-- **Android** · A Java client with no external libraries and an APK of about 45 KB.
-- **Sharing** · A single-use invitation expires after 15 minutes. The phone encrypts coordinates with AES-256-GCM and protects keys with Android Keystore.
-- **Backend** · Node and Cloudflare Workers share the same server code. It keeps the latest encrypted reading and deletes it when sharing stops.
-
-[Source code](https://github.com/primevishnu/wayfarer) · [Android releases](https://github.com/primevishnu/wayfarer/releases)
-
-</details>
-
-<details>
-<summary><b>Playlist Analyzer</b> · Local video player, study planner and seven themes</summary>
-
-[Open the player](https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/) and pick a video folder. Choose a playback speed to see how much time is left, then set a deadline or a daily study goal.
-
-- **Playback** · Pin speeds per video, resume from a bookmark and keep notes alongside your playlist.
-- **Library** · Scan nested folders, read `yt-dlp` metadata and flag likely duplicates.
-- **Storage** · Videos stay on your device. The web app saves progress in this browser using IndexedDB. The desktop version uses Python and SQLite.
-- **Themes** · Leonardo, Sistine, Orbit, Afterglow, Folio, Signal and Pearl.
-
-[Launch in browser](https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/) · [Source and desktop setup](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player)
-
-</details>
-
-<details>
-<summary><b>BookForge</b> · Local Windows e-book reader and converter</summary>
-
-A desktop app for reading almost any book format locally and converting on demand with live **0%–100%** progress tracking.
-
-- **Reader** · Native PyMuPDF for PDF/EPUB/MOBI/FB2/HTML/XPS/SVG, direct DjVuLibre rendering for DjVu, direct comic &amp; image archives, and fast EPUB prep for Calibre-only formats like `AZW3`, `LIT`, `LRF`, `PDB` and `CHM`.
-- **Conversion** · Export at will to `PDF`, `EPUB`, `AZW3`, `MOBI`, `DOCX`, `TXT`, `FB2`, `RTF` or `CBZ` with live percentages, cancel/retry, and a batch CLI.
-- **Desktop &amp; storage** · Native Edge WebView2 window launched by a C# `.exe` with a custom icon, SQLite database for exact reading position, zoom and bookmarks, and clean title-named folders.
-
-[Source and setup](https://github.com/primevishnu/BookForge)
+- **BookForge** runs page rendering in a separate Python process. If the renderer stops, the next page request can start a fresh one. SQLite keeps the reading position and bookmarks.
+- **RoadThrash** runs its simulation at 120 Hz. The Rust renderer interpolates between updates and uses wgpu and WGSL shaders for the road, weather and lighting.
+- **Playlist Analyzer** reads videos from the selected folder. The browser version stores progress in IndexedDB, and the Python desktop version uses SQLite.
+- **Wayfarer** encrypts the coordinates on each phone. The self-hosted service keeps only the latest position from each person.
+- **MirrorCall** feeds Android Camera2 frames into WebRTC. Applying the flip before transmission makes it visible to the other caller.
 
 </details>
 
 <a id="production-pipeline"></a>
 
-## CI/CD pipeline
+## How I run services
 
-<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/pipeline-architecture.svg" /><img src="./assets/pipeline-architecture.svg" width="100%" alt="Git pull requests flow through GitHub Actions, SonarQube, Docker or JAR packaging, Nginx and Grafana. Monitoring informs the next release." /></picture></p>
+When an API slows down, I start with the request in Nginx, check the JVM and host metrics for the same time window, then compare them with database activity.
+
+<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/pipeline-architecture.svg" /><img src="./assets/pipeline-architecture.svg" width="100%" alt="A pull request goes through GitHub Actions, SonarQube, packaging, deployment and monitoring in Grafana." /></picture></p>
 
 <details>
-<summary><b>Follow a deployment</b> · From a pull request to a running service</summary>
+<summary><b>From pull request to production</b></summary>
 
-1. **Build** · GitHub Actions runs on self-hosted Linux runners. SonarQube checks the pull request before packaging.
-2. **Package** · Build a Docker image, a Spring Boot JAR or a React bundle depending on the service.
-3. **Deploy** · Cloudflare handles DNS, Nginx routes requests and `systemd` restarts failed services.
-4. **Observe** · Node Exporter collects host metrics. Spring Boot Actuator and Micrometer expose application metrics. Prometheus collects them and Grafana shows both views together.
+1. **Build and check.** Self-hosted Linux runners execute GitHub Actions workflows. SonarQube checks the code before packaging.
+2. **Package and deploy.** Depending on the service, I ship a Docker image, a Spring Boot JAR or a React bundle. Cloudflare handles DNS, Nginx routes requests and systemd manages services.
+3. **Observe.** Node Exporter reports host metrics. Actuator and Micrometer expose application metrics. Prometheus collects both so I can compare them in Grafana.
 
-**Focus** · Combining self-hosted runners, containerized packaging, automated service restarts and unified host-to-database observability.
+<a id="terminal-whoami"></a>
+
+<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/terminal-whoami.svg" /><img src="./assets/terminal-whoami.svg" width="100%" alt="My infrastructure tools and the services I use to build, route and monitor deployments." /></picture></p>
 
 </details>
 
 <a id="tech-arsenal"></a>
 
-## Tech stack
+## Tools I use
 
-<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/tech-orbit.svg" /><img src="./assets/tech-orbit.svg" width="100%" alt="Azure, AWS, Terraform, GitHub Actions, Docker, Linux, Prometheus, Grafana, databases, Java, Python and WebRTC" /></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/tech-orbit.svg" /><img src="./assets/tech-orbit.svg" width="100%" alt="Azure, AWS, Terraform, GitHub Actions, Linux, Docker, Prometheus, Grafana, Couchbase, PostgreSQL, Python, JavaScript, Java and Rust." /></picture></p>
 
 <details>
-<summary><b>More tools</b> · Networking, data platforms and development</summary>
+<summary><b>Cloud, networking and data platforms</b></summary>
 
-- **Cloud** · Azure VMs, VNets, peering, NSGs, Azure Firewall, Entra ID, RBAC and PIM. AWS EC2, VPC, security groups and IAM.
+- **Azure** · Virtual machines, virtual networks, peering, network security groups, Azure Firewall, Entra ID and privileged access.
+- **AWS** · EC2, VPC, security groups and IAM.
 - **Networking** · OpenVPN, Nginx, Cloudflare DNS and TCP/IP.
-- **Databases** · Couchbase Server 8.0, Capella, YugabyteDB, PostgreSQL, MySQL, Oracle, Redis, Aerospike and Cassandra.
-- **Data pipelines** · Debezium and Kafka for change data capture.
-- **Development** · Python, Bash, Java, JavaScript, C++, Android Camera2, WebRTC, HTML, CSS, SQLite and IndexedDB.
+- **Databases** · Couchbase Server and Capella, YugabyteDB, PostgreSQL, MySQL, Oracle, Redis, Aerospike and Cassandra.
+- **Change data capture** · Debezium and Kafka.
 
 </details>
 
@@ -141,7 +90,33 @@ A desktop app for reading almost any book format locally and converting on deman
 
 ## GitHub activity
 
-<p><a href="https://github.com/primevishnu?tab=repositories"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/live-telemetry.svg" /><img src="./assets/live-telemetry.svg" width="100%" alt="GitHub statistics, language share by bytes and weekly commits on the default branches of my original public projects" /></picture></a></p>
+<p><a href="https://github.com/primevishnu?tab=repositories"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/live-telemetry.svg" /><img src="./assets/live-telemetry.svg" width="100%" alt="Language share by bytes and 12 weeks of default-branch commits across my original public projects." /></picture></a></p>
+
+<a id="live-repo-radar"></a>
+
+### Repositories and releases
+
+<!-- LIVE_ACTIVITY:START -->
+
+| Project | Release | Pushed |
+| :-- | :-- | --: |
+| [BookForge](https://github.com/primevishnu/BookForge) | [v1.0.3](https://github.com/primevishnu/BookForge/releases/tag/v1.0.3) | 2026-12-29 |
+| [RoadThrash](https://github.com/primevishnu/RoadThrash) | — | 2026-12-29 |
+| [Playlist Analyzer](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player) | [Web app](https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/) | 2026-12-15 |
+| [Wayfarer](https://github.com/primevishnu/wayfarer) | [v1.0.0](https://github.com/primevishnu/wayfarer/releases/tag/v1.0.0) | 2026-12-14 |
+| [MirrorCall](https://github.com/primevishnu/mirrorcall) | [v2.1.0](https://github.com/primevishnu/mirrorcall/releases/tag/v2.1.0) | 2026-11-16 |
+| [ArraySort](https://github.com/primevishnu/ARRAYSORT) | — | 2021-06-03 |
+
+<!-- LIVE_ACTIVITY:END -->
+
+[All repositories](https://github.com/primevishnu?tab=repositories) · [How the dashboard updates](./scripts/update_stats.py)
+
+<details>
+<summary>What the numbers cover</summary>
+
+The daily workflow reads my original public repositories, excluding forks and this profile. Language percentages use GitHub’s byte counts. The weekly chart counts commits on each default branch in seven-day periods ending today in UTC. The contribution calendar below follows GitHub’s own contribution rules.
+
+</details>
 
 <a id="contribution-snake"></a>
 
@@ -150,31 +125,8 @@ A desktop app for reading almost any book format locally and converting on deman
   <img alt="Snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/primevishnu/primevishnu/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
-<details>
-<summary><b>How the charts work</b> · Data sources and updates</summary>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=primevishnu&amp;label=Profile%20views&amp;color=66e3c4&amp;labelColor=141724&amp;style=flat-square" alt="Profile views" />
+</p>
 
-The dashboard uses GitHub’s language byte counts and groups commits on the default branches into seven-day periods ending today (UTC). It excludes forks and this profile repository. The snake follows the separate contribution calendar on my GitHub account.
-
-[Stats generator](./scripts/update_stats.py) · [Daily workflow](./.github/workflows/update-profile.yml) · [Followers](https://github.com/primevishnu?tab=followers)
-
-</details>
-
-<a id="live-repo-radar"></a>
-
-## Recently updated
-
-<!-- LIVE_ACTIVITY:START -->
-
-| Repository | Language | Last push |
-| :-- | :-- | --: |
-| [RoadThrash](https://github.com/primevishnu/RoadThrash) | Rust | 2026-12-29 |
-| [BookForge](https://github.com/primevishnu/BookForge) | Python | 2026-12-29 |
-| [Playlist Analyzer](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player) | JavaScript | 2026-12-15 |
-| [Wayfarer](https://github.com/primevishnu/wayfarer) | Java | 2026-12-14 |
-| [MirrorCall](https://github.com/primevishnu/mirrorcall) | JavaScript | 2026-11-16 |
-
-<!-- LIVE_ACTIVITY:END -->
-
-[All repositories →](https://github.com/primevishnu?tab=repositories)
-
-<p><a href="#terminal-whoami"><img src="./assets/footer-wave.svg" width="100%" alt="Thanks for stopping by · Back to the terminal" /></a></p>
+<p><a href="#profile-top"><img src="./assets/footer-wave.svg" width="100%" alt="Back to the top" /></a></p>

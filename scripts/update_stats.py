@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 from urllib.error import HTTPError
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 from mobile import dashboard
@@ -20,6 +21,7 @@ END = "<!-- LIVE_ACTIVITY:END -->"
 WEEKS = 12
 PROJECTS = {
     "BookForge": "BookForge",
+    "RoadThrash": "RoadThrash",
     "Local-Playlist-Length-Calculator-player": "Playlist Analyzer",
     "mirrorcall": "MirrorCall",
     "wayfarer": "Wayfarer",
@@ -47,6 +49,15 @@ def pages(path):
         page += 1
 
 
+def latest_release(repo):
+    try:
+        return github(f"repos/{repo['full_name']}/releases/latest")["tag_name"]
+    except HTTPError as error:
+        if error.code == 404:
+            return None
+        raise
+
+
 def fetch_profile_data(username, today):
     user = github(f"users/{username}")
     repos = [r for r in pages(f"users/{username}/repos?type=owner")
@@ -72,12 +83,14 @@ def fetch_profile_data(username, today):
     total = sum(totals.values()) or 1
     languages = [(name, 100 * size / total)
                  for name, size in sorted(totals.items(), key=lambda pair: -pair[1])[:6]]
-    return dict(user=user, repos=repos, languages=languages, weeks=weeks, first=first, today=today)
+    releases = {repo["name"]: latest_release(repo) for repo in repos[:10]}
+    return dict(user=user, repos=repos, releases=releases, languages=languages, weeks=weeks,
+                first=first, today=today)
 
 
 def render_telemetry_svg(data):
     repos, user, weeks = data["repos"], data["user"], data["weeks"]
-    stats = [("On GitHub since", user["created_at"][:4]), ("Original repos", len(repos)),
+    stats = [("On GitHub since", user["created_at"][:4]), ("Public projects", len(repos)),
              ("Followers", user["followers"]), ("Commits in 12 weeks", sum(weeks))]
     lines = []
     for i, (label, value) in enumerate(stats):
@@ -117,7 +130,7 @@ def render_telemetry_svg(data):
   </style>
   <rect x="1" y="1" width="958" height="374" rx="17" fill="#141724" stroke="#30354a"/>
   <path d="M1 108H959M475 108V376M500 308H930M500 255H930M500 202H930" stroke="#30354a"/>
-  <text x="30" y="148" class="title">Languages by code size</text>
+  <text x="30" y="148" class="title">Top languages by bytes</text>
   <text x="510" y="148" class="title">Weekly commits</text>
   <text x="510" y="345" class="label">{data['first']:%d %b}</text>
   <text x="924" y="345" text-anchor="end" class="label">{data['today']:%d %b}</text>
@@ -127,13 +140,19 @@ def render_telemetry_svg(data):
 
 
 def render_activity_block(data):
-    rows = ["| Repository | Language | Last push |", "| :-- | :-- | --: |"]
-    for repo in data["repos"][:5]:
+    rows = ["| Project | Release | Pushed |", "| :-- | :-- | --: |"]
+    for repo in data["repos"][:10]:
         name = repo["name"]
         label = PROJECTS.get(name, name if len(name) <= 22 else name[:20]+"…")
-        lang = repo.get("language") or "—"
+        tag = data["releases"][name]
+        release = "—"
+        if tag:
+            text = escape(tag).replace("|", "&#124;").replace("[", "&#91;").replace("]", "&#93;")
+            release = f"[{text}]({repo['html_url']}/releases/tag/{quote(tag, safe='')})"
+        elif name == "Local-Playlist-Length-Calculator-player":
+            release = "[Web app](https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/)"
         date = (repo.get("pushed_at") or "—")[:10]
-        rows.append(f"| [{label}]({repo['html_url']}) | {lang} | {date} |")
+        rows.append(f"| [{label}]({repo['html_url']}) | {release} | {date} |")
     return "\n".join(rows)
 
 

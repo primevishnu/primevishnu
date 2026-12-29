@@ -83,6 +83,6 @@
     <text x="27" y="173" font-size="19" fill="#c7cde2">Postgres · Kafka</text>
     <text x="27" y="205" font-size="19" fill="#c7cde2">Python · Bash</text>
     <text x="27" y="237" font-size="19" fill="#c7cde2">Java · JavaScript</text>
-    <text x="27" y="269" font-size="19" fill="#c7cde2">C++ · WebRTC</text>
+    <text x="27" y="269" font-size="19" fill="#c7cde2">Rust · WGSL · C#</text>
   </g>
 </svg>
