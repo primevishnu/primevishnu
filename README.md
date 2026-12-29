@@ -167,11 +167,11 @@ The dashboard uses GitHub’s language byte counts and groups commits on the def
 
 | Repository | Language | Last push |
 | :-- | :-- | --: |
+| [RoadThrash](https://github.com/primevishnu/RoadThrash) | Rust | 2026-12-29 |
 | [BookForge](https://github.com/primevishnu/BookForge) | Python | 2026-12-29 |
 | [Playlist Analyzer](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player) | JavaScript | 2026-12-15 |
 | [Wayfarer](https://github.com/primevishnu/wayfarer) | Java | 2026-12-14 |
 | [MirrorCall](https://github.com/primevishnu/mirrorcall) | JavaScript | 2026-11-16 |
-| [ArraySort](https://github.com/primevishnu/ARRAYSORT) | HTML | 2021-06-03 |
 
 <!-- LIVE_ACTIVITY:END -->
 

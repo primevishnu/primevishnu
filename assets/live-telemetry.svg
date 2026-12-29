@@ -16,37 +16,37 @@
   <text x="30" y="40" class="label">On GitHub since</text>
   <text x="30" y="83" class="value">2020</text>
   <text x="265" y="40" class="label">Original repos</text>
-  <text x="265" y="83" class="value">5</text>
+  <text x="265" y="83" class="value">6</text>
   <text x="500" y="40" class="label">Followers</text>
   <text x="500" y="83" class="value">3</text>
   <text x="735" y="40" class="label">Commits in 12 weeks</text>
-  <text x="735" y="83" class="value">20</text>
+  <text x="735" y="83" class="value">22</text>
   <text x="30" y="188">JavaScript</text>
   <rect x="193" y="177" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="177" width="65.41" height="9" rx="4" fill="#b3a3ff"/>
-  <text x="435" y="188" text-anchor="end" fill="#b3a3ff">40.1%</text>
-  <text x="30" y="219">Python</text>
+  <rect class="grow" x="193" y="177" width="45.87" height="9" rx="4" fill="#b3a3ff"/>
+  <text x="435" y="188" text-anchor="end" fill="#b3a3ff">28.1%</text>
+  <text x="30" y="219">Rust</text>
   <rect x="193" y="208" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="208" width="38.54" height="9" rx="4" fill="#66e3c4"/>
-  <text x="435" y="219" text-anchor="end" fill="#66e3c4">23.6%</text>
-  <text x="30" y="250">Java</text>
+  <rect class="grow" x="193" y="208" width="44.40" height="9" rx="4" fill="#66e3c4"/>
+  <text x="435" y="219" text-anchor="end" fill="#66e3c4">27.2%</text>
+  <text x="30" y="250">Python</text>
   <rect x="193" y="239" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="239" width="20.82" height="9" rx="4" fill="#83bfff"/>
-  <text x="435" y="250" text-anchor="end" fill="#83bfff">12.8%</text>
-  <text x="30" y="281">CSS</text>
+  <rect class="grow" x="193" y="239" width="27.18" height="9" rx="4" fill="#83bfff"/>
+  <text x="435" y="250" text-anchor="end" fill="#83bfff">16.7%</text>
+  <text x="30" y="281">Java</text>
   <rect x="193" y="270" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="270" width="18.09" height="9" rx="4" fill="#dbb0fa"/>
-  <text x="435" y="281" text-anchor="end" fill="#dbb0fa">11.1%</text>
-  <text x="30" y="312">HTML</text>
+  <rect class="grow" x="193" y="270" width="14.52" height="9" rx="4" fill="#dbb0fa"/>
+  <text x="435" y="281" text-anchor="end" fill="#dbb0fa">8.9%</text>
+  <text x="30" y="312">CSS</text>
   <rect x="193" y="301" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="301" width="12.91" height="9" rx="4" fill="#98b2ee"/>
-  <text x="435" y="312" text-anchor="end" fill="#98b2ee">7.9%</text>
-  <text x="30" y="343">C++</text>
+  <rect class="grow" x="193" y="301" width="12.63" height="9" rx="4" fill="#98b2ee"/>
+  <text x="435" y="312" text-anchor="end" fill="#98b2ee">7.8%</text>
+  <text x="30" y="343">HTML</text>
   <rect x="193" y="332" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="332" width="6.51" height="9" rx="4" fill="#a4dfdc"/>
-  <text x="435" y="343" text-anchor="end" fill="#a4dfdc">4.0%</text>
-  <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 261 L733 308 L768 308 L803 203 L838 250 L873 308 L908 285 V308 H523 Z" fill="url(#area)"/>
-  <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 261 L733 308 L768 308 L803 203 L838 250 L873 308 L908 285" stroke="#66e3c4" fill="none" stroke-width="3" stroke-linejoin="round"/>
+  <rect class="grow" x="193" y="332" width="9.01" height="9" rx="4" fill="#a4dfdc"/>
+  <text x="435" y="343" text-anchor="end" fill="#a4dfdc">5.5%</text>
+  <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 261 L733 308 L768 308 L803 203 L838 250 L873 308 L908 261 V308 H523 Z" fill="url(#area)"/>
+  <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 261 L733 308 L768 308 L803 203 L838 250 L873 308 L908 261" stroke="#66e3c4" fill="none" stroke-width="3" stroke-linejoin="round"/>
   <circle cx="523" cy="308" r="4.5" fill="#66e3c4"/>
   <circle cx="558" cy="308" r="4.5" fill="#66e3c4"/>
   <circle cx="593" cy="308" r="4.5" fill="#66e3c4"/>
@@ -61,6 +61,6 @@
   <circle cx="838" cy="250" r="4.5" fill="#66e3c4"/>
   <text x="838" y="236" text-anchor="middle" font-size="15">5</text>
   <circle cx="873" cy="308" r="4.5" fill="#66e3c4"/>
-  <circle cx="908" cy="285" r="4.5" fill="#66e3c4"/>
-  <text x="908" y="271" text-anchor="middle" font-size="15">2</text>
+  <circle cx="908" cy="261" r="4.5" fill="#66e3c4"/>
+  <text x="908" y="247" text-anchor="middle" font-size="15">4</text>
 </svg>
