@@ -13,8 +13,6 @@
 
 I’m Vishnu, based in Hyderabad. I look after Linux servers, deployment pipelines and databases. I learn new tools by building things I want to use.
 
-One debugging session started on page 1,800. I jumped there in a long book and the reader froze. Now one of my BookForge tests stops the renderer mid-read and checks that I can still turn the page.
-
 <a id="featured-builds"></a>
 
 ## Featured builds
