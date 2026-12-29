@@ -19,6 +19,7 @@ START = "<!-- LIVE_ACTIVITY:START -->"
 END = "<!-- LIVE_ACTIVITY:END -->"
 WEEKS = 12
 PROJECTS = {
+    "BookForge": "BookForge",
     "Local-Playlist-Length-Calculator-player": "Playlist Analyzer",
     "mirrorcall": "MirrorCall",
     "wayfarer": "Wayfarer",

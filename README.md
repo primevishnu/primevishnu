@@ -12,6 +12,10 @@
   <a href="#live-repo-radar">Repos</a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=primevishnu&amp;label=Profile%20views&amp;color=66e3c4&amp;labelColor=141724&amp;style=flat-square" alt="Profile views" />
+</p>
+
 <a id="terminal-whoami"></a>
 
 I work with Linux infrastructure, build deployment pipelines and manage databases. My side projects usually start with a question like *can a compass point to a friend?*
@@ -32,15 +36,18 @@ I like to understand how a tool works before I depend on it. For a slow API, tha
 ## Featured builds
 
 <p align="center">
-  <a href="https://github.com/primevishnu/mirrorcall"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/mirrorcall.svg" /><img width="32%" src="./assets/mirrorcall.svg" alt="MirrorCall · Explore the Android video calling app on GitHub" /></picture></a>
-  <a href="https://github.com/primevishnu/wayfarer"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/wayfarer.svg" /><img width="32%" src="./assets/wayfarer.svg" alt="Wayfarer · Explore the private compass app on GitHub" /></picture></a>
-  <a href="https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/playlist.svg" /><img width="32%" src="./assets/playlist.svg" alt="Launch Playlist Analyzer in your browser" /></picture></a>
+  <a href="https://github.com/primevishnu/mirrorcall"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/mirrorcall.svg" /><img width="48%" src="./assets/mirrorcall.svg" alt="MirrorCall · Explore the Android video calling app on GitHub" /></picture></a>
+  <a href="https://github.com/primevishnu/wayfarer"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/wayfarer.svg" /><img width="48%" src="./assets/wayfarer.svg" alt="Wayfarer · Explore the private compass app on GitHub" /></picture></a>
+  <br />
+  <a href="https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/playlist.svg" /><img width="48%" src="./assets/playlist.svg" alt="Launch Playlist Analyzer in your browser" /></picture></a>
+  <a href="https://github.com/primevishnu/BookForge"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/primevishnu/primevishnu/main/assets/mobile/bookforge.svg" /><img width="48%" src="./assets/bookforge.svg" alt="BookForge · Explore the local e-book reader and converter on GitHub" /></picture></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/primevishnu/mirrorcall/releases">MirrorCall releases</a> &nbsp;·&nbsp;
   <a href="https://github.com/primevishnu/wayfarer/releases">Wayfarer releases</a> &nbsp;·&nbsp;
-  <strong><a href="https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/">Launch Playlist Analyzer ↗</a></strong>
+  <strong><a href="https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/">Launch Playlist Analyzer ↗</a></strong> &nbsp;·&nbsp;
+  <a href="https://github.com/primevishnu/BookForge">BookForge</a>
 </p>
 
 <details>
@@ -80,6 +87,19 @@ While two people share their locations, a compass needle points toward the other
 - **Themes** · Leonardo, Sistine, Orbit, Afterglow, Folio, Signal and Pearl.
 
 [Launch in browser](https://primevishnu.github.io/Local-Playlist-Length-Calculator-player/) · [Source and desktop setup](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player)
+
+</details>
+
+<details>
+<summary><b>BookForge</b> · Local Windows e-book reader and converter</summary>
+
+A desktop app for reading almost any book format locally and converting on demand with live **0%–100%** progress tracking.
+
+- **Reader** · Native PyMuPDF for PDF/EPUB/MOBI/FB2/HTML/XPS/SVG, direct DjVuLibre rendering for DjVu, direct comic &amp; image archives, and fast EPUB prep for Calibre-only formats like `AZW3`, `LIT`, `LRF`, `PDB` and `CHM`.
+- **Conversion** · Export at will to `PDF`, `EPUB`, `AZW3`, `MOBI`, `DOCX`, `TXT`, `FB2`, `RTF` or `CBZ` with live percentages, cancel/retry, and a batch CLI.
+- **Desktop &amp; storage** · Native Edge WebView2 window launched by a C# `.exe` with a custom icon, SQLite database for exact reading position, zoom and bookmarks, and clean title-named folders.
+
+[Source and setup](https://github.com/primevishnu/BookForge)
 
 </details>
 
@@ -148,6 +168,7 @@ The dashboard uses GitHub’s language byte counts and groups commits on the def
 
 | Repository | Language | Last push |
 | :-- | :-- | --: |
+| [BookForge](https://github.com/primevishnu/BookForge) | Python | 2026-12-29 |
 | [Playlist Analyzer](https://github.com/primevishnu/Local-Playlist-Length-Calculator-player) | JavaScript | 2026-12-15 |
 | [Wayfarer](https://github.com/primevishnu/wayfarer) | Java | 2026-12-14 |
 | [MirrorCall](https://github.com/primevishnu/mirrorcall) | JavaScript | 2026-11-16 |

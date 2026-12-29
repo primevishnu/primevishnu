@@ -27,7 +27,7 @@ def layout(name, width, height, windows):
         for path in content.findall(f"{{{NS}}}path"):
             if path.get("d", "").startswith("M95 86"):
                 path.set("d", "M95 86H985")
-    if name in {"mirrorcall", "wayfarer", "playlist"}:
+    if name in {"mirrorcall", "wayfarer", "playlist", "bookforge"}:
         title = content.find(f"{{{NS}}}text")
         title.set("font-size", "36")
         title.set("text-anchor", "middle")
@@ -64,5 +64,5 @@ if __name__ == "__main__":
         (0, 0, 0, 0, 591, 284), (110, 284, 594, 45, 365, 237)])
     layout("hero-banner", 710, 745, [
         (0, 0, 0, 0, 710, 278), (125, 278, 700, 12, 460, 337), (0, 615, 0, 278, 710, 130)])
-    for name in ("mirrorcall", "wayfarer", "playlist"):
+    for name in ("mirrorcall", "wayfarer", "playlist", "bookforge"):
         layout(name, 360, 242, [(0, 0, 0, 0, 360, 242)])
