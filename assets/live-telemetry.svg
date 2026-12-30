@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" role="img" aria-label="GitHub activity through 2026-12-29" fill="#e9ebf8" font-size="18" font-family="Segoe UI, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" role="img" aria-label="GitHub activity through 2026-12-30" fill="#e9ebf8" font-size="18" font-family="Segoe UI, sans-serif">
   <defs>
     <linearGradient id="area" x2="0" y2="1"><stop stop-color="#66e3c4" stop-opacity=".35"/><stop offset="1" stop-color="#66e3c4" stop-opacity=".02"/></linearGradient>
   </defs>
@@ -11,8 +11,8 @@
   <path d="M1 108H959M475 108V376M500 308H930M500 255H930M500 202H930" stroke="#30354a"/>
   <text x="30" y="148" class="title">Top languages by bytes</text>
   <text x="510" y="148" class="title">Weekly commits</text>
-  <text x="510" y="345" class="label">07 Oct</text>
-  <text x="924" y="345" text-anchor="end" class="label">29 Dec</text>
+  <text x="510" y="345" class="label">08 Oct</text>
+  <text x="924" y="345" text-anchor="end" class="label">30 Dec</text>
   <text x="30" y="40" class="label">On GitHub since</text>
   <text x="30" y="83" class="value">2020</text>
   <text x="265" y="40" class="label">Public projects</text>
@@ -23,27 +23,27 @@
   <text x="735" y="83" class="value">25</text>
   <text x="30" y="188">JavaScript</text>
   <rect x="193" y="177" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="177" width="43.92" height="9" rx="4" fill="#b3a3ff"/>
-  <text x="435" y="188" text-anchor="end" fill="#b3a3ff">26.9%</text>
+  <rect class="grow" x="193" y="177" width="44.09" height="9" rx="4" fill="#b3a3ff"/>
+  <text x="435" y="188" text-anchor="end" fill="#b3a3ff">27.0%</text>
   <text x="30" y="219">Rust</text>
   <rect x="193" y="208" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="208" width="42.26" height="9" rx="4" fill="#66e3c4"/>
-  <text x="435" y="219" text-anchor="end" fill="#66e3c4">25.9%</text>
+  <rect class="grow" x="193" y="208" width="41.73" height="9" rx="4" fill="#66e3c4"/>
+  <text x="435" y="219" text-anchor="end" fill="#66e3c4">25.6%</text>
   <text x="30" y="250">Python</text>
   <rect x="193" y="239" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="239" width="33.33" height="9" rx="4" fill="#83bfff"/>
-  <text x="435" y="250" text-anchor="end" fill="#83bfff">20.4%</text>
+  <rect class="grow" x="193" y="239" width="33.71" height="9" rx="4" fill="#83bfff"/>
+  <text x="435" y="250" text-anchor="end" fill="#83bfff">20.7%</text>
   <text x="30" y="281">Java</text>
   <rect x="193" y="270" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="270" width="13.83" height="9" rx="4" fill="#dbb0fa"/>
-  <text x="435" y="281" text-anchor="end" fill="#dbb0fa">8.5%</text>
+  <rect class="grow" x="193" y="270" width="13.65" height="9" rx="4" fill="#dbb0fa"/>
+  <text x="435" y="281" text-anchor="end" fill="#dbb0fa">8.4%</text>
   <text x="30" y="312">CSS</text>
   <rect x="193" y="301" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="301" width="12.04" height="9" rx="4" fill="#98b2ee"/>
-  <text x="435" y="312" text-anchor="end" fill="#98b2ee">7.4%</text>
+  <rect class="grow" x="193" y="301" width="12.27" height="9" rx="4" fill="#98b2ee"/>
+  <text x="435" y="312" text-anchor="end" fill="#98b2ee">7.5%</text>
   <text x="30" y="343">HTML</text>
   <rect x="193" y="332" width="163" height="9" rx="4" fill="#2d3249"/>
-  <rect class="grow" x="193" y="332" width="8.58" height="9" rx="4" fill="#a4dfdc"/>
+  <rect class="grow" x="193" y="332" width="8.62" height="9" rx="4" fill="#a4dfdc"/>
   <text x="435" y="343" text-anchor="end" fill="#a4dfdc">5.3%</text>
   <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 261 L733 308 L768 308 L803 203 L838 250 L873 308 L908 226 V308 H523 Z" fill="url(#area)"/>
   <path d="M523 308 L558 308 L593 308 L628 308 L663 308 L698 261 L733 308 L768 308 L803 203 L838 250 L873 308 L908 226" stroke="#66e3c4" fill="none" stroke-width="3" stroke-linejoin="round"/>
